@@ -29,7 +29,7 @@
    "n": 15,
    "status": "wait",
    "cand": {
-    "at": "06:08",
+    "at": "06:28",
     "kind": null,
     "fav": 3.0
    }
@@ -43,7 +43,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 13,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "06:28",
+    "kind": null,
+    "fav": 1.7
+   }
   },
   {
    "race_id": "202605050804",
@@ -276,5 +281,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-11-29T06:23+09:00"
+ "updated": "2026-11-29T06:28+09:00"
 }
