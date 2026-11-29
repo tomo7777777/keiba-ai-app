@@ -13,9 +13,9 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "10:32",
+    "at": "10:44",
     "kind": null,
-    "fav": 1.2
+    "fav": 1.1
    }
   },
   {
@@ -81,9 +81,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "10:21",
+    "at": "10:44",
     "kind": null,
-    "fav": 3.0
+    "fav": 1.5
    }
   },
   {
@@ -177,7 +177,12 @@
    "surface": "ダ",
    "distance": 1500,
    "n": 9,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:44",
+    "kind": null,
+    "fav": 2.3
+   }
   },
   {
    "race_id": "202646112902",
@@ -199,7 +204,13 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 9,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:44",
+    "kind": null,
+    "fav": 2.0,
+    "skip": "1番人気が2.0倍と強いため穴は見送り"
+   }
   },
   {
    "race_id": "202646112904",
@@ -521,5 +532,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-11-29T10:37+09:00"
+ "updated": "2026-11-29T10:43+09:00"
 }
