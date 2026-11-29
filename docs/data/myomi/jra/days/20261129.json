@@ -4060,6 +4060,13 @@
     "at": "13:30",
     "kind": null,
     "fav": 1.3
+   },
+   "ev": {
+    "at": "13:41",
+    "tickets": [],
+    "sel": null,
+    "fav": 1.5,
+    "v": 2
    }
   },
   {
@@ -7256,7 +7263,12 @@
    "surface": "ダ",
    "distance": 1800,
    "n": 13,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "13:41",
+    "kind": null,
+    "fav": 3.0
+   }
   },
   {
    "race_id": "202608050811",
@@ -7281,5 +7293,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-11-29T13:35+09:00"
+ "updated": "2026-11-29T13:41+09:00"
 }
