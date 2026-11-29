@@ -2444,7 +2444,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 16,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "11:23",
+    "kind": null,
+    "fav": 2.4
+   }
   },
   {
    "race_id": "202605050808",
@@ -4161,5 +4166,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-11-29T11:17+09:00"
+ "updated": "2026-11-29T11:23+09:00"
 }
