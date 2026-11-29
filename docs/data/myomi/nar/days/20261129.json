@@ -29,9 +29,13 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "10:15",
-    "kind": null,
-    "fav": 3.0
+    "at": "10:38",
+    "kind": "ana",
+    "fav": 3.3,
+    "axis": 2,
+    "name": "サツキクローネ",
+    "pop": 4,
+    "odds": 6.6
    }
   },
   {
@@ -91,7 +95,12 @@
    "surface": "ダ",
    "distance": 850,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:38",
+    "kind": null,
+    "fav": 2.8
+   }
   },
   {
    "race_id": "202636112907",
@@ -512,5 +521,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-11-29T10:32+09:00"
+ "updated": "2026-11-29T10:37+09:00"
 }
