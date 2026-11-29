@@ -1019,13 +1019,9 @@
    "n": 11,
    "status": "locked",
    "cand": {
-    "at": "12:50",
-    "kind": "hon",
-    "fav": 3.8,
-    "axis": 6,
-    "name": "ディーファンクス",
-    "pop": 3,
-    "odds": 7.3
+    "at": "13:01",
+    "kind": null,
+    "fav": 2.9
    },
    "horses": [
     {
@@ -1449,9 +1445,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "12:39",
+    "at": "13:01",
     "kind": null,
-    "fav": 2.0
+    "fav": 2.4
    }
   },
   {
@@ -1501,9 +1497,13 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "12:39",
-    "kind": null,
-    "fav": 1.4
+    "at": "13:02",
+    "kind": "hon",
+    "fav": 1.2,
+    "axis": 2,
+    "name": "アンニンドウフ",
+    "pop": 2,
+    "odds": 3.7
    }
   },
   {
@@ -1570,10 +1570,9 @@
    "n": 9,
    "status": "locked",
    "cand": {
-    "at": "12:50",
+    "at": "13:01",
     "kind": null,
-    "fav": 2.4,
-    "skip": "1番人気が2.4倍と強いため穴は見送り"
+    "fav": 2.5
    },
    "horses": [
     {
@@ -1784,13 +1783,13 @@
    "n": 9,
    "status": "wait",
    "cand": {
-    "at": "12:39",
-    "kind": "hon",
-    "fav": 2.6,
+    "at": "13:02",
+    "kind": "ana",
+    "fav": 3.2,
     "axis": 8,
     "name": "モーモーセオリー",
-    "pop": 3,
-    "odds": 6.1
+    "pop": 4,
+    "odds": 6.7
    }
   },
   {
@@ -1804,13 +1803,13 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "12:39",
+    "at": "13:02",
     "kind": "hon",
-    "fav": 2.9,
+    "fav": 3.3,
     "axis": 7,
     "name": "ハートサイン",
     "pop": 1,
-    "odds": 2.9
+    "odds": 3.3
    }
   },
   {
@@ -2058,7 +2057,12 @@
    "surface": "ダ",
    "distance": 1300,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "13:02",
+    "kind": null,
+    "fav": 1.8
+   }
   },
   {
    "race_id": "202655112903",
@@ -2160,5 +2164,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-11-29T12:55+09:00"
+ "updated": "2026-11-29T13:01+09:00"
 }
