@@ -11,7 +11,16 @@
    "surface": "ダ",
    "distance": 1300,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:09",
+    "kind": "hon",
+    "fav": 1.5,
+    "axis": 10,
+    "name": "エリオステモン",
+    "pop": 2,
+    "odds": 7.2
+   }
   },
   {
    "race_id": "202636112902",
@@ -33,7 +42,12 @@
    "surface": "ダ",
    "distance": 1300,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:09",
+    "kind": null,
+    "fav": 1.9
+   }
   },
   {
    "race_id": "202636112904",
@@ -44,7 +58,12 @@
    "surface": "ダ",
    "distance": 1300,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:09",
+    "kind": null,
+    "fav": 4.8
+   }
   },
   {
    "race_id": "202636112905",
@@ -487,5 +506,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-11-29T06:03+09:00"
+ "updated": "2026-11-29T10:09+09:00"
 }
