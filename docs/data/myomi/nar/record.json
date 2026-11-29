@@ -437,7 +437,7 @@
    }
   }
  ],
- "races": 546,
+ "races": 547,
  "axis_top3": 6,
  "axis_n": 37,
  "ev_old": {
@@ -493,12 +493,12 @@
   },
   "hon": {
    "label": "本命レース ワイド",
-   "races": 10,
+   "races": 11,
    "hit_races": 0,
-   "tickets": 14,
-   "inv": 1400,
+   "tickets": 15,
+   "inv": 1500,
    "ret": 0
   }
  },
- "updated": "2026-11-29T18:17+09:00"
+ "updated": "2026-11-29T18:21+09:00"
 }
