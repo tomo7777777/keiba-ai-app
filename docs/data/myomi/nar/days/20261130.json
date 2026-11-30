@@ -346,9 +346,9 @@
    "n": 10,
    "status": "locked",
    "cand": {
-    "at": "12:02",
+    "at": "12:13",
     "kind": null,
-    "fav": 2.2
+    "fav": 3.4
    },
    "horses": [
     {
@@ -738,7 +738,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:13",
+    "kind": null,
+    "fav": 2.4
+   }
   },
   {
    "race_id": "202644113003",
@@ -749,7 +754,12 @@
    "surface": "ダ",
    "distance": 1200,
    "n": 13,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:13",
+    "kind": null,
+    "fav": 2.5
+   }
   },
   {
    "race_id": "202644113004",
@@ -760,7 +770,13 @@
    "surface": "ダ",
    "distance": 1600,
    "n": 14,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:13",
+    "kind": null,
+    "fav": 1.0,
+    "skip": "1番人気が1.0倍と強いため穴は見送り"
+   }
   },
   {
    "race_id": "202644113005",
@@ -861,9 +877,9 @@
    "n": 10,
    "status": "locked",
    "cand": {
-    "at": "12:02",
+    "at": "12:13",
     "kind": null,
-    "fav": 1.4
+    "fav": 1.6
    },
    "horses": [
     {
@@ -1102,9 +1118,9 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "11:52",
+    "at": "12:13",
     "kind": null,
-    "fav": 1.8
+    "fav": 2.1
    }
   },
   {
@@ -1135,9 +1151,13 @@
    "n": 7,
    "status": "wait",
    "cand": {
-    "at": "11:52",
-    "kind": null,
-    "fav": 1.0
+    "at": "12:13",
+    "kind": "hon",
+    "fav": 1.1,
+    "axis": 5,
+    "name": "ボルサリーノ",
+    "pop": 3,
+    "odds": 9.6
    }
   },
   {
@@ -1212,5 +1232,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-11-30T12:07+09:00"
+ "updated": "2026-11-30T12:12+09:00"
 }
