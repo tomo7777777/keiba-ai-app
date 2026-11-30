@@ -29,9 +29,13 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "10:18",
-    "kind": null,
-    "fav": 4.0
+    "at": "10:39",
+    "kind": "ana",
+    "fav": 3.2,
+    "axis": 8,
+    "name": "リトルエンジェル",
+    "pop": 7,
+    "odds": 10.4
    }
   },
   {
@@ -56,9 +60,9 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "10:18",
+    "at": "10:39",
     "kind": null,
-    "fav": 1.9
+    "fav": 1.0
    }
   },
   {
@@ -70,7 +74,12 @@
    "surface": "ダ",
    "distance": 1300,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:39",
+    "kind": null,
+    "fav": 2.6
+   }
   },
   {
    "race_id": "202636113006",
@@ -81,7 +90,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:39",
+    "kind": null,
+    "fav": 3.7
+   }
   },
   {
    "race_id": "202636113007",
@@ -418,5 +432,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-11-30T10:33+09:00"
+ "updated": "2026-11-30T10:38+09:00"
 }
