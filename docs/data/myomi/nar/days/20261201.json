@@ -13,7 +13,7 @@
    "n": 11,
    "status": "locked",
    "cand": {
-    "at": "11:05",
+    "at": "11:14",
     "kind": null,
     "fav": 2.6
    },
@@ -269,9 +269,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "10:52",
-    "kind": null,
-    "fav": 1.2
+    "at": "11:14",
+    "kind": "hon",
+    "fav": 2.7,
+    "axis": 3,
+    "name": "ロジマンボ",
+    "pop": 2,
+    "odds": 2.8
    }
   },
   {
@@ -285,9 +289,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "10:52",
+    "at": "11:14",
     "kind": null,
-    "fav": 2.0
+    "fav": 2.7
    }
   },
   {
@@ -301,9 +305,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "10:52",
-    "kind": null,
-    "fav": 1.4
+    "at": "11:14",
+    "kind": "hon",
+    "fav": 1.6,
+    "axis": 12,
+    "name": "ニシノトマラナイ",
+    "pop": 2,
+    "odds": 4.3
    }
   },
   {
@@ -670,5 +678,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-01T11:05+09:00"
+ "updated": "2026-12-01T11:14+09:00"
 }
