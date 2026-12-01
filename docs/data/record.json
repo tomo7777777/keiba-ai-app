@@ -1,9 +1,53 @@
 {
- "strategies": {},
- "days": [],
+ "strategies": {
+  "honmei": {
+   "races": 4,
+   "hit_races": 2,
+   "inv": 1600,
+   "ret": 1440
+  }
+ },
+ "days": [
+  {
+   "date": "20261123",
+   "honmei": {
+    "races": 1,
+    "hit_races": 0,
+    "inv": 400,
+    "ret": 0
+   }
+  },
+  {
+   "date": "20261128",
+   "honmei": {
+    "races": 1,
+    "hit_races": 1,
+    "inv": 400,
+    "ret": 150
+   }
+  },
+  {
+   "date": "20261129",
+   "honmei": {
+    "races": 1,
+    "hit_races": 0,
+    "inv": 400,
+    "ret": 0
+   }
+  },
+  {
+   "date": "20261130",
+   "honmei": {
+    "races": 1,
+    "hit_races": 1,
+    "inv": 400,
+    "ret": 1290
+   }
+  }
+ ],
  "marks": {
-  "races": 6,
-  "honmei_win": 2,
-  "honmei_top3": 4
+  "races": 42,
+  "honmei_win": 12,
+  "honmei_top3": 26
  }
 }
