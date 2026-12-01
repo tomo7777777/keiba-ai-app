@@ -690,9 +690,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "12:05",
-    "kind": null,
-    "fav": 1.5
+    "at": "12:15",
+    "kind": "hon",
+    "fav": 1.4,
+    "axis": 10,
+    "name": "ユマハム",
+    "pop": 2,
+    "odds": 5.2
    }
   },
   {
@@ -743,10 +747,9 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "11:51",
+    "at": "12:15",
     "kind": null,
-    "fav": 1.2,
-    "skip": "1番人気が1.2倍と強いため穴は見送り"
+    "fav": 1.6
    }
   },
   {
@@ -973,7 +976,12 @@
    "surface": "ダ",
    "distance": 1500,
    "n": 9,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:15",
+    "kind": null,
+    "fav": 1.2
+   }
   },
   {
    "race_id": "202646120102",
@@ -1097,5 +1105,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-01T12:10+09:00"
+ "updated": "2026-12-01T12:14+09:00"
 }
