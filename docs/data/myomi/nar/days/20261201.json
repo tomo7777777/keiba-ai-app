@@ -787,7 +787,7 @@
    "n": 12,
    "status": "locked",
    "cand": {
-    "at": "12:33",
+    "at": "12:43",
     "kind": null,
     "fav": 1.4
    },
@@ -1076,7 +1076,7 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "12:34",
+    "at": "12:43",
     "kind": null,
     "fav": 2.0
    }
@@ -1262,9 +1262,13 @@
    "n": 13,
    "status": "wait",
    "cand": {
-    "at": "12:20",
-    "kind": null,
-    "fav": 2.9
+    "at": "12:43",
+    "kind": "hon",
+    "fav": 2.1,
+    "axis": 9,
+    "name": "ピタゴラ",
+    "pop": 3,
+    "odds": 7.5
    }
   },
   {
@@ -1276,7 +1280,13 @@
    "surface": "ダ",
    "distance": 1600,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:43",
+    "kind": null,
+    "fav": 1.9,
+    "skip": "1番人気が1.9倍と強いため穴は見送り"
+   }
   },
   {
    "race_id": "202644120106",
@@ -1516,5 +1526,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-01T12:38+09:00"
+ "updated": "2026-12-01T12:42+09:00"
 }
