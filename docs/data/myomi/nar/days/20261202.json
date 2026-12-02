@@ -469,13 +469,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "10:31",
+    "at": "10:40",
     "kind": "hon",
     "fav": 1.9,
     "axis": 7,
     "name": "スティルアイライズ",
     "pop": 3,
-    "odds": 5.6
+    "odds": 5.3
    }
   },
   {
@@ -555,7 +555,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:40",
+    "kind": null,
+    "fav": 2.1
+   }
   },
   {
    "race_id": "202647120209",
@@ -566,7 +571,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:40",
+    "kind": null,
+    "fav": 2.7
+   }
   },
   {
    "race_id": "202647120210",
@@ -1026,7 +1036,7 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "10:31",
+    "at": "10:40",
     "kind": "hon",
     "fav": 2.3,
     "axis": 4,
@@ -1160,5 +1170,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-02T10:35+09:00"
+ "updated": "2026-12-02T10:40+09:00"
 }
