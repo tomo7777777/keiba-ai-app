@@ -33,7 +33,12 @@
    "surface": "ダ",
    "distance": 1600,
    "n": 8,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:06",
+    "kind": null,
+    "fav": 1.0
+   }
   },
   {
    "race_id": "202644120204",
@@ -1537,7 +1542,7 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "11:42",
+    "at": "12:05",
     "kind": null,
     "fav": 1.0,
     "skip": "1番人気が1.0倍と強いため穴は見送り"
@@ -3342,5 +3347,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-02T12:00+09:00"
+ "updated": "2026-12-02T12:05+09:00"
 }
