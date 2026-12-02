@@ -449,13 +449,13 @@
     }
    },
    "cand": {
-    "at": "10:26",
+    "at": "10:35",
     "kind": "hon",
     "fav": 1.0,
     "axis": 6,
     "name": "アクティーボ",
     "pop": 2,
-    "odds": 12.1
+    "odds": 7.6
    }
   },
   {
@@ -505,9 +505,13 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "10:12",
-    "kind": null,
-    "fav": 2.1
+    "at": "10:36",
+    "kind": "hon",
+    "fav": 1.8,
+    "axis": 3,
+    "name": "ヒルノブリスベン",
+    "pop": 2,
+    "odds": 4.4
    }
   },
   {
@@ -826,13 +830,9 @@
    "n": 9,
    "status": "locked",
    "cand": {
-    "at": "10:26",
-    "kind": "hon",
-    "fav": 1.0,
-    "axis": 4,
-    "name": "シュタイナー",
-    "pop": 3,
-    "odds": 34.8
+    "at": "10:36",
+    "kind": null,
+    "fav": 1.0
    },
    "horses": [
     {
@@ -1064,7 +1064,12 @@
    "surface": "ダ",
    "distance": 1870,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:36",
+    "kind": null,
+    "fav": 2.8
+   }
   },
   {
    "race_id": "202650120206",
@@ -1075,7 +1080,13 @@
    "surface": "ダ",
    "distance": 820,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:36",
+    "kind": null,
+    "fav": 2.8,
+    "skip": "1番人気が2.8倍と強いため穴は見送り"
+   }
   },
   {
    "race_id": "202650120207",
@@ -1086,7 +1097,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 9,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:36",
+    "kind": null,
+    "fav": 2.0
+   }
   },
   {
    "race_id": "202650120208",
@@ -1144,5 +1160,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-02T10:30+09:00"
+ "updated": "2026-12-02T10:35+09:00"
 }
