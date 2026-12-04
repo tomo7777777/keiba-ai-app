@@ -683,7 +683,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:36",
+    "kind": null,
+    "fav": 1.0
+   }
   },
   {
    "race_id": "202647120408",
@@ -705,7 +710,12 @@
    "surface": "ダ",
    "distance": 1580,
    "n": 8,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:36",
+    "kind": null,
+    "fav": 2.4
+   }
   },
   {
    "race_id": "202647120410",
@@ -1030,7 +1040,7 @@
    "n": 5,
    "status": "locked",
    "cand": {
-    "at": "10:26",
+    "at": "10:35",
     "kind": null,
     "fav": 1.0
    },
@@ -1181,7 +1191,12 @@
    "surface": "ダ",
    "distance": 820,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:35",
+    "kind": null,
+    "fav": 1.4
+   }
   },
   {
    "race_id": "202650120407",
@@ -1192,7 +1207,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 9,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:36",
+    "kind": "hon",
+    "fav": 1.9,
+    "axis": 8,
+    "name": "クオンタムゲート",
+    "pop": 1,
+    "odds": 1.9
+   }
   },
   {
    "race_id": "202650120408",
@@ -1250,5 +1274,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-04T10:30+09:00"
+ "updated": "2026-12-04T10:35+09:00"
 }
