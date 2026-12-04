@@ -1,0 +1,271 @@
+{
+ "circuit": "nar",
+ "date": "20261205",
+ "races": [
+  {
+   "race_id": "202654120501",
+   "place": "高知",
+   "r": 1,
+   "name": "AB混合",
+   "start": "14:50",
+   "surface": "ダ",
+   "distance": 1600,
+   "n": 8,
+   "status": "wait"
+  },
+  {
+   "race_id": "202654120502",
+   "place": "高知",
+   "r": 2,
+   "name": "C3ー12",
+   "start": "15:25",
+   "surface": "ダ",
+   "distance": 1600,
+   "n": 10,
+   "status": "wait"
+  },
+  {
+   "race_id": "202654120503",
+   "place": "高知",
+   "r": 3,
+   "name": "C3ー11",
+   "start": "16:05",
+   "surface": "ダ",
+   "distance": 1300,
+   "n": 9,
+   "status": "wait"
+  },
+  {
+   "race_id": "202654120504",
+   "place": "高知",
+   "r": 4,
+   "name": "酒盗特別(C3)",
+   "start": "16:40",
+   "surface": "ダ",
+   "distance": 1300,
+   "n": 11,
+   "status": "wait"
+  },
+  {
+   "race_id": "202654120505",
+   "place": "高知",
+   "r": 5,
+   "name": "長浜特別",
+   "start": "17:15",
+   "surface": "ダ",
+   "distance": 1800,
+   "n": 12,
+   "status": "wait"
+  },
+  {
+   "race_id": "202654120506",
+   "place": "高知",
+   "r": 6,
+   "name": "C3ー9",
+   "start": "17:45",
+   "surface": "ダ",
+   "distance": 1300,
+   "n": 12,
+   "status": "wait"
+  },
+  {
+   "race_id": "202654120507",
+   "place": "高知",
+   "r": 7,
+   "name": "C3ー8",
+   "start": "18:20",
+   "surface": "ダ",
+   "distance": 1300,
+   "n": 8,
+   "status": "wait"
+  },
+  {
+   "race_id": "202654120508",
+   "place": "高知",
+   "r": 8,
+   "name": "C3ー7",
+   "start": "18:50",
+   "surface": "ダ",
+   "distance": 1300,
+   "n": 11,
+   "status": "wait"
+  },
+  {
+   "race_id": "202654120509",
+   "place": "高知",
+   "r": 9,
+   "name": "Bー3",
+   "start": "19:20",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 10,
+   "status": "wait"
+  },
+  {
+   "race_id": "202654120510",
+   "place": "高知",
+   "r": 10,
+   "name": "Bー2",
+   "start": "19:50",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 10,
+   "status": "wait"
+  },
+  {
+   "race_id": "202654120511",
+   "place": "高知",
+   "r": 11,
+   "name": "新川川特別(B)",
+   "start": "20:20",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 9,
+   "status": "wait"
+  },
+  {
+   "race_id": "202654120512",
+   "place": "高知",
+   "r": 12,
+   "name": "ファイナルレース(B)",
+   "start": "20:50",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 12,
+   "status": "wait"
+  },
+  {
+   "race_id": "202655120501",
+   "place": "佐賀",
+   "r": 1,
+   "name": "パッカルくんのおとしもの賞(C2)",
+   "start": "14:45",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 12,
+   "status": "wait"
+  },
+  {
+   "race_id": "202655120502",
+   "place": "佐賀",
+   "r": 2,
+   "name": "C2ー19組",
+   "start": "15:20",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 9,
+   "status": "wait"
+  },
+  {
+   "race_id": "202655120503",
+   "place": "佐賀",
+   "r": 3,
+   "name": "C2ー18組",
+   "start": "15:55",
+   "surface": "ダ",
+   "distance": 1300,
+   "n": 11,
+   "status": "wait"
+  },
+  {
+   "race_id": "202655120504",
+   "place": "佐賀",
+   "r": 4,
+   "name": "長崎街道北方宿特選(C1)",
+   "start": "16:25",
+   "surface": "ダ",
+   "distance": 1300,
+   "n": 10,
+   "status": "wait"
+  },
+  {
+   "race_id": "202655120505",
+   "place": "佐賀",
+   "r": 5,
+   "name": "アルデバラン特別(2歳)",
+   "start": "17:00",
+   "surface": "ダ",
+   "distance": 1750,
+   "n": 9,
+   "status": "wait"
+  },
+  {
+   "race_id": "202655120506",
+   "place": "佐賀",
+   "r": 6,
+   "name": "ひむかのくろうま賞(C2)",
+   "start": "17:35",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 9,
+   "status": "wait"
+  },
+  {
+   "race_id": "202655120507",
+   "place": "佐賀",
+   "r": 7,
+   "name": "C1ー4組",
+   "start": "18:05",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 12,
+   "status": "wait"
+  },
+  {
+   "race_id": "202655120508",
+   "place": "佐賀",
+   "r": 8,
+   "name": "SAGAリベンジャーズドリーム(C2)",
+   "start": "18:35",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 12,
+   "status": "wait"
+  },
+  {
+   "race_id": "202655120509",
+   "place": "佐賀",
+   "r": 9,
+   "name": "KYUSHU DREAM賞(C1)",
+   "start": "19:05",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 9,
+   "status": "wait"
+  },
+  {
+   "race_id": "202655120510",
+   "place": "佐賀",
+   "r": 10,
+   "name": "サガデーナイト競馬賞(B)",
+   "start": "19:35",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 11,
+   "status": "wait"
+  },
+  {
+   "race_id": "202655120511",
+   "place": "佐賀",
+   "r": 11,
+   "name": "国際ボランティア・デー賞",
+   "start": "20:10",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 8,
+   "status": "wait"
+  },
+  {
+   "race_id": "202655120512",
+   "place": "佐賀",
+   "r": 12,
+   "name": "SAGAリベFEVER14(C2)",
+   "start": "20:40",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 14,
+   "status": "wait"
+  }
+ ],
+ "updated": "2026-12-05T06:01+09:00"
+}
