@@ -380,7 +380,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:17",
+    "kind": "hon",
+    "fav": 1.4,
+    "axis": 9,
+    "name": "シジミノヒナコ",
+    "pop": 3,
+    "odds": 7.7
+   }
   },
   {
    "race_id": "202647120404",
@@ -832,5 +841,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-04T10:12+09:00"
+ "updated": "2026-12-04T10:16+09:00"
 }
