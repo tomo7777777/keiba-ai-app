@@ -601,13 +601,9 @@
     }
    },
    "cand": {
-    "at": "10:31",
-    "kind": "hon",
-    "fav": 2.0,
-    "axis": 9,
-    "name": "フォーエバーラブ",
-    "pop": 2,
-    "odds": 2.1
+    "at": "10:40",
+    "kind": null,
+    "fav": 1.8
    }
   },
   {
@@ -621,9 +617,13 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "10:31",
-    "kind": null,
-    "fav": 2.8
+    "at": "10:40",
+    "kind": "hon",
+    "fav": 2.9,
+    "axis": 8,
+    "name": "アドバンスモダン",
+    "pop": 1,
+    "odds": 2.9
    }
   },
   {
@@ -699,7 +699,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:40",
+    "kind": null,
+    "fav": 2.5
+   }
   },
   {
    "race_id": "202647120409",
@@ -1140,7 +1145,7 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "10:31",
+    "at": "10:40",
     "kind": null,
     "fav": 1.2
    }
@@ -1227,7 +1232,13 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:40",
+    "kind": null,
+    "fav": 1.0,
+    "skip": "1番人気が1.0倍と強いため穴は見送り"
+   }
   },
   {
    "race_id": "202650120409",
@@ -1274,5 +1285,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-04T10:35+09:00"
+ "updated": "2026-12-04T10:40+09:00"
 }
