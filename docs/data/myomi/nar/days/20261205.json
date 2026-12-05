@@ -163,7 +163,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:26",
+    "kind": "ana",
+    "fav": 3.1,
+    "axis": 1,
+    "name": "ウルトラリオ",
+    "pop": 5,
+    "odds": 10.9
+   }
   },
   {
    "race_id": "202655120502",
@@ -174,7 +183,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 9,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:26",
+    "kind": null,
+    "fav": 2.5
+   }
   },
   {
    "race_id": "202655120503",
@@ -287,5 +301,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-05T12:20+09:00"
+ "updated": "2026-12-05T12:26+09:00"
 }
