@@ -31,7 +31,16 @@
    "surface": "ダ",
    "distance": 1600,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "11:25",
+    "kind": "hon",
+    "fav": 4.2,
+    "axis": 11,
+    "name": "エメヴィベール",
+    "pop": 1,
+    "odds": 4.2
+   }
   },
   {
    "race_id": "202654120503",
@@ -276,5 +285,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-05T11:14+09:00"
+ "updated": "2026-12-05T11:25+09:00"
 }
