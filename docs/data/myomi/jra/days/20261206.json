@@ -29,13 +29,13 @@
    "n": 14,
    "status": "wait",
    "cand": {
-    "at": "06:21",
+    "at": "06:43",
     "kind": "ana",
     "fav": 3.0,
     "axis": 11,
     "name": "サスケソルトバーン",
-    "pop": 5,
-    "odds": 17.9
+    "pop": 6,
+    "odds": 18.4
    }
   },
   {
@@ -320,7 +320,12 @@
    "surface": "芝",
    "distance": 1400,
    "n": 16,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "06:43",
+    "kind": null,
+    "fav": 4.5
+   }
   },
   {
    "race_id": "202609050204",
@@ -422,5 +427,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-06T06:37+09:00"
+ "updated": "2026-12-06T06:42+09:00"
 }
