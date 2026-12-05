@@ -13,7 +13,7 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "12:21",
+    "at": "12:43",
     "kind": null,
     "fav": 1.5
    }
@@ -64,7 +64,12 @@
    "surface": "ダ",
    "distance": 1300,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:43",
+    "kind": null,
+    "fav": 2.2
+   }
   },
   {
    "race_id": "202654120505",
@@ -215,7 +220,16 @@
    "surface": "ダ",
    "distance": 1300,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:43",
+    "kind": "hon",
+    "fav": 3.4,
+    "axis": 2,
+    "name": "ロベルタインパクト",
+    "pop": 1,
+    "odds": 3.4
+   }
   },
   {
    "race_id": "202655120505",
@@ -306,5 +320,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-05T12:37+09:00"
+ "updated": "2026-12-05T12:43+09:00"
 }
