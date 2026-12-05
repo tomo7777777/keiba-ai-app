@@ -11,7 +11,16 @@
    "surface": "ダ",
    "distance": 1600,
    "n": 8,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:52",
+    "kind": "hon",
+    "fav": 2.4,
+    "axis": 8,
+    "name": "ヒビキ",
+    "pop": 2,
+    "odds": 3.3
+   }
   },
   {
    "race_id": "202654120502",
@@ -267,5 +276,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-05T06:01+09:00"
+ "updated": "2026-12-05T10:52+09:00"
 }
