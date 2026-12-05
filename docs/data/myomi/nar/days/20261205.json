@@ -266,7 +266,16 @@
    "surface": "ダ",
    "distance": 1300,
    "n": 8,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "14:22",
+    "kind": "hon",
+    "fav": 1.0,
+    "axis": 4,
+    "name": "リゼレインボー",
+    "pop": 2,
+    "odds": 52.5
+   }
   },
   {
    "race_id": "202654120508",
@@ -334,13 +343,10 @@
    "n": 12,
    "status": "locked",
    "cand": {
-    "at": "14:10",
-    "kind": "hon",
-    "fav": 1.8,
-    "axis": 6,
-    "name": "ユイガネーシャ",
-    "pop": 2,
-    "odds": 6.1
+    "at": "14:22",
+    "kind": null,
+    "fav": 1.7,
+    "skip": "1番人気が1.7倍と強いため穴は見送り"
    },
    "horses": [
     {
@@ -627,9 +633,9 @@
    "n": 9,
    "status": "wait",
    "cand": {
-    "at": "13:58",
+    "at": "14:22",
     "kind": null,
-    "fav": 2.4
+    "fav": 2.7
    }
   },
   {
@@ -776,5 +782,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-05T14:16+09:00"
+ "updated": "2026-12-05T14:22+09:00"
 }
