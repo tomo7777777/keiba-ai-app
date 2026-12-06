@@ -13,7 +13,7 @@
    "n": 11,
    "status": "locked",
    "cand": {
-    "at": "14:33",
+    "at": "14:44",
     "kind": null,
     "fav": 1.6
    },
@@ -269,9 +269,13 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "14:33",
-    "kind": null,
-    "fav": 3.2
+    "at": "14:44",
+    "kind": "ana",
+    "fav": 3.2,
+    "axis": 1,
+    "name": "カミイダイヤモンド",
+    "pop": 6,
+    "odds": 15.0
    }
   },
   {
@@ -429,10 +433,9 @@
    "n": 8,
    "status": "locked",
    "cand": {
-    "at": "14:33",
+    "at": "14:44",
     "kind": null,
-    "fav": 2.0,
-    "skip": "1番人気が2.0倍と強いため穴は見送り"
+    "fav": 1.8
    },
    "horses": [
     {
@@ -619,13 +622,13 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "14:22",
+    "at": "14:44",
     "kind": "hon",
-    "fav": 3.0,
+    "fav": 1.9,
     "axis": 4,
     "name": "クロスアヴァンセ",
-    "pop": 1,
-    "odds": 3.0
+    "pop": 2,
+    "odds": 4.3
    }
   },
   {
@@ -685,7 +688,12 @@
    "surface": "ダ",
    "distance": 1300,
    "n": 8,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "14:44",
+    "kind": null,
+    "fav": 2.2
+   }
   },
   {
    "race_id": "202655120608",
@@ -732,5 +740,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-06T14:38+09:00"
+ "updated": "2026-12-06T14:44+09:00"
 }
