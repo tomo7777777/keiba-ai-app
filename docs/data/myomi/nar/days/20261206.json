@@ -80,7 +80,12 @@
    "surface": "ダ",
    "distance": 1300,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "13:07",
+    "kind": null,
+    "fav": 1.1
+   }
   },
   {
    "race_id": "202654120606",
@@ -187,13 +192,9 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "12:44",
-    "kind": "ana",
-    "fav": 4.0,
-    "axis": 4,
-    "name": "スイートゥンビター",
-    "pop": 4,
-    "odds": 5.4
+    "at": "13:07",
+    "kind": null,
+    "fav": 4.1
    }
   },
   {
@@ -311,5 +312,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-06T13:01+09:00"
+ "updated": "2026-12-06T13:07+09:00"
 }
