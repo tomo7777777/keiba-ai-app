@@ -13,7 +13,7 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "13:59",
+    "at": "14:10",
     "kind": null,
     "fav": 1.5,
     "skip": "1番人気が1.5倍と強いため穴は見送り"
@@ -30,9 +30,9 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "13:47",
+    "at": "14:10",
     "kind": null,
-    "fav": 3.0
+    "fav": 3.2
    }
   },
   {
@@ -63,13 +63,9 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "13:47",
-    "kind": "ana",
-    "fav": 3.1,
-    "axis": 2,
-    "name": "プリティスーチャン",
-    "pop": 4,
-    "odds": 8.0
+    "at": "14:10",
+    "kind": null,
+    "fav": 3.1
    }
   },
   {
@@ -185,7 +181,7 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "13:47",
+    "at": "14:10",
     "kind": null,
     "fav": 2.0
    }
@@ -271,7 +267,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "14:10",
+    "kind": "hon",
+    "fav": 3.8,
+    "axis": 2,
+    "name": "ブリージンウェイ",
+    "pop": 2,
+    "odds": 5.0
+   }
   },
   {
    "race_id": "202655120607",
@@ -329,5 +334,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-06T14:04+09:00"
+ "updated": "2026-12-06T14:10+09:00"
 }
