@@ -3773,7 +3773,7 @@
    "surface": "ダ",
    "distance": 1300,
    "n": 10,
-   "status": "wait",
+   "status": "missed",
    "cand": {
     "at": "17:25",
     "kind": null,
@@ -3833,5 +3833,5 @@
    }
   }
  ],
- "updated": "2026-12-06T18:47+09:00"
+ "updated": "2026-12-06T19:14+09:00"
 }
