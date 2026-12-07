@@ -2344,10 +2344,9 @@
    "n": 10,
    "status": "locked",
    "cand": {
-    "at": "14:03",
+    "at": "14:12",
     "kind": null,
-    "fav": 1.3,
-    "skip": "1番人気が1.3倍と強いため穴は見送り"
+    "fav": 1.3
    },
    "horses": [
     {
@@ -3093,9 +3092,13 @@
    "n": 11,
    "status": "locked",
    "cand": {
-    "at": "14:03",
-    "kind": null,
-    "fav": 2.1
+    "at": "14:12",
+    "kind": "hon",
+    "fav": 2.7,
+    "axis": 5,
+    "name": "プリンセスナツキ",
+    "pop": 2,
+    "odds": 5.7
    },
    "horses": [
     {
@@ -3349,13 +3352,13 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "14:03",
+    "at": "14:12",
     "kind": "hon",
     "fav": 1.5,
     "axis": 11,
     "name": "オーキデパフュメ",
     "pop": 3,
-    "odds": 12.4
+    "odds": 13.0
    }
   },
   {
@@ -3402,9 +3405,9 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "13:49",
+    "at": "14:12",
     "kind": null,
-    "fav": 3.0
+    "fav": 3.7
    }
   },
   {
@@ -3456,7 +3459,16 @@
    "surface": "ダ",
    "distance": 1500,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "14:12",
+    "kind": "hon",
+    "fav": 1.9,
+    "axis": 1,
+    "name": "クールロジック",
+    "pop": 3,
+    "odds": 9.3
+   }
   },
   {
    "race_id": "202648120709",
@@ -3739,13 +3751,13 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "13:58",
+    "at": "14:12",
     "kind": "hon",
     "fav": 1.0,
     "axis": 4,
     "name": "テムアメリカン",
     "pop": 3,
-    "odds": 26.3
+    "odds": 25.6
    }
   },
   {
@@ -3893,5 +3905,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-07T14:07+09:00"
+ "updated": "2026-12-07T14:12+09:00"
 }
