@@ -1550,13 +1550,13 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "12:07",
-    "kind": "hon",
-    "fav": 2.7,
+    "at": "12:30",
+    "kind": "ana",
+    "fav": 3.1,
     "axis": 8,
     "name": "ディスクリプション",
-    "pop": 3,
-    "odds": 5.7
+    "pop": 4,
+    "odds": 6.2
    }
   },
   {
@@ -1590,13 +1590,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "12:07",
+    "at": "12:30",
     "kind": "hon",
-    "fav": 3.6,
-    "axis": 1,
-    "name": "タイキモンストル",
-    "pop": 3,
-    "odds": 6.1
+    "fav": 4.2,
+    "axis": 4,
+    "name": "アイスボウル",
+    "pop": 2,
+    "odds": 6.0
    }
   },
   {
@@ -1628,7 +1628,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 9,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:30",
+    "kind": null,
+    "fav": 2.5
+   }
   },
   {
    "race_id": "202636120712",
@@ -1687,7 +1692,12 @@
    "surface": "ダ",
    "distance": 1500,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:30",
+    "kind": null,
+    "fav": 1.2
+   }
   },
   {
    "race_id": "202643120704",
@@ -1698,7 +1708,12 @@
    "surface": "ダ",
    "distance": 1200,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:30",
+    "kind": null,
+    "fav": 2.1
+   }
   },
   {
    "race_id": "202643120705",
@@ -1988,7 +2003,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:30",
+    "kind": null,
+    "fav": 3.5
+   }
   },
   {
    "race_id": "202655120704",
@@ -1999,7 +2019,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:30",
+    "kind": null,
+    "fav": 2.4
+   }
   },
   {
    "race_id": "202655120705",
@@ -2090,5 +2115,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-07T12:25+09:00"
+ "updated": "2026-12-07T12:30+09:00"
 }
