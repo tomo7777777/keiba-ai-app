@@ -216,13 +216,9 @@
    "n": 9,
    "status": "locked",
    "cand": {
-    "at": "10:35",
-    "kind": "hon",
-    "fav": 2.0,
-    "axis": 3,
-    "name": "ハイシエラ",
-    "pop": 1,
-    "odds": 2.0
+    "at": "10:44",
+    "kind": null,
+    "fav": 2.1
    },
    "horses": [
     {
@@ -495,7 +491,12 @@
    "surface": "ダ",
    "distance": 850,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:44",
+    "kind": null,
+    "fav": 2.5
+   }
   },
   {
    "race_id": "202636120709",
@@ -944,5 +945,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-07T10:35+09:00"
+ "updated": "2026-12-07T10:43+09:00"
 }
