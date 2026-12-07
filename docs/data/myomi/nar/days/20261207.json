@@ -216,13 +216,13 @@
    "n": 9,
    "status": "locked",
    "cand": {
-    "at": "10:26",
+    "at": "10:35",
     "kind": "hon",
-    "fav": 3.1,
-    "axis": 4,
-    "name": "ラスティングボイス",
-    "pop": 2,
-    "odds": 4.6
+    "fav": 2.0,
+    "axis": 3,
+    "name": "ハイシエラ",
+    "pop": 1,
+    "odds": 2.0
    },
    "horses": [
     {
@@ -478,7 +478,13 @@
    "surface": "ダ",
    "distance": 850,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:35",
+    "kind": null,
+    "fav": 2.5,
+    "skip": "1番人気が2.5倍と強いため穴は見送り"
+   }
   },
   {
    "race_id": "202636120708",
@@ -938,5 +944,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-07T10:30+09:00"
+ "updated": "2026-12-07T10:35+09:00"
 }
