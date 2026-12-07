@@ -196,6 +196,13 @@
     "at": "10:17",
     "kind": null,
     "fav": 1.0
+   },
+   "ev": {
+    "at": "10:26",
+    "tickets": [],
+    "sel": null,
+    "fav": 1.1,
+    "v": 2
    }
   },
   {
@@ -207,7 +214,16 @@
    "surface": "ダ",
    "distance": 1300,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:26",
+    "kind": "hon",
+    "fav": 3.1,
+    "axis": 4,
+    "name": "ラスティングボイス",
+    "pop": 2,
+    "odds": 4.6
+   }
   },
   {
    "race_id": "202636120703",
@@ -218,7 +234,16 @@
    "surface": "ダ",
    "distance": 1300,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:26",
+    "kind": "hon",
+    "fav": 2.0,
+    "axis": 8,
+    "name": "スピードブラッシュ",
+    "pop": 3,
+    "odds": 8.0
+   }
   },
   {
    "race_id": "202636120704",
@@ -460,7 +485,13 @@
    "surface": "ダ",
    "distance": 920,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:26",
+    "kind": null,
+    "fav": 2.3,
+    "skip": "1番人気が2.3倍と強いため穴は見送り"
+   }
   },
   {
    "race_id": "202648120702",
@@ -716,5 +747,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-07T10:17+09:00"
+ "updated": "2026-12-07T10:25+09:00"
 }
