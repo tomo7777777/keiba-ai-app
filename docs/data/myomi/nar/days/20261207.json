@@ -1900,9 +1900,9 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "12:53",
+    "at": "13:07",
     "kind": null,
-    "fav": 3.3
+    "fav": 3.0
    }
   },
   {
@@ -1986,7 +1986,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "13:07",
+    "kind": null,
+    "fav": 1.4
+   }
   },
   {
    "race_id": "202643120701",
@@ -2163,13 +2168,13 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "12:44",
-    "kind": "hon",
-    "fav": 3.5,
+    "at": "13:07",
+    "kind": "ana",
+    "fav": 3.9,
     "axis": 4,
     "name": "モッツァレラ",
-    "pop": 2,
-    "odds": 6.2
+    "pop": 4,
+    "odds": 8.2
    }
   },
   {
@@ -2199,13 +2204,9 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "12:44",
-    "kind": "hon",
-    "fav": 1.9,
-    "axis": 11,
-    "name": "レーヌシェーヌ",
-    "pop": 3,
-    "odds": 7.6
+    "at": "13:07",
+    "kind": null,
+    "fav": 2.4
    }
   },
   {
@@ -2219,9 +2220,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "12:44",
+    "at": "13:07",
     "kind": null,
-    "fav": 1.9
+    "fav": 2.0
    }
   },
   {
@@ -2328,9 +2329,9 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "12:44",
+    "at": "13:07",
     "kind": null,
-    "fav": 1.0
+    "fav": 1.4
    }
   },
   {
@@ -2483,5 +2484,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-07T13:02+09:00"
+ "updated": "2026-12-07T13:06+09:00"
 }
