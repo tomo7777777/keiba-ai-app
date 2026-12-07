@@ -1278,13 +1278,9 @@
    "n": 11,
    "status": "locked",
    "cand": {
-    "at": "12:16",
-    "kind": "hon",
-    "fav": 2.6,
-    "axis": 11,
-    "name": "ミッキーハッスル",
-    "pop": 3,
-    "odds": 4.2
+    "at": "12:25",
+    "kind": null,
+    "fav": 1.4
    },
    "horses": [
     {
@@ -1538,13 +1534,9 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "12:02",
-    "kind": "hon",
-    "fav": 3.1,
-    "axis": 9,
-    "name": "レンダリング",
-    "pop": 3,
-    "odds": 3.9
+    "at": "12:25",
+    "kind": null,
+    "fav": 1.7
    }
   },
   {
@@ -1678,7 +1670,13 @@
    "surface": "ダ",
    "distance": 1200,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:25",
+    "kind": null,
+    "fav": 1.1,
+    "skip": "1番人気が1.1倍と強いため穴は見送り"
+   }
   },
   {
    "race_id": "202643120703",
@@ -1970,7 +1968,16 @@
    "surface": "ダ",
    "distance": 1300,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:25",
+    "kind": "hon",
+    "fav": 1.9,
+    "axis": 4,
+    "name": "テムアメリカン",
+    "pop": 1,
+    "odds": 1.9
+   }
   },
   {
    "race_id": "202655120703",
@@ -2083,5 +2090,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-07T12:20+09:00"
+ "updated": "2026-12-07T12:25+09:00"
 }
