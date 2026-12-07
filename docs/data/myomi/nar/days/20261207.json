@@ -1957,13 +1957,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "12:35",
-    "kind": "ana",
-    "fav": 5.4,
-    "axis": 3,
-    "name": "キイチヘリオス",
-    "pop": 5,
-    "odds": 8.3
+    "at": "12:58",
+    "kind": null,
+    "fav": 2.0
    }
   },
   {
@@ -2073,7 +2069,12 @@
    "surface": "ダ",
    "distance": 1200,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:58",
+    "kind": null,
+    "fav": 1.7
+   }
   },
   {
    "race_id": "202643120706",
@@ -2183,9 +2184,9 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "12:35",
+    "at": "12:58",
     "kind": null,
-    "fav": 1.9
+    "fav": 2.0
    }
   },
   {
@@ -2483,5 +2484,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-07T12:53+09:00"
+ "updated": "2026-12-07T12:57+09:00"
 }
