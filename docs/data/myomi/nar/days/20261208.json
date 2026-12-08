@@ -919,9 +919,9 @@
    "n": 12,
    "status": "locked",
    "cand": {
-    "at": "11:45",
+    "at": "11:54",
     "kind": null,
-    "fav": 1.7
+    "fav": 2.0
    },
    "horses": [
     {
@@ -1294,7 +1294,12 @@
    "surface": "ダ",
    "distance": 1600,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "11:54",
+    "kind": null,
+    "fav": 1.7
+   }
   },
   {
    "race_id": "202636120811",
@@ -1721,5 +1726,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-08T11:49+09:00"
+ "updated": "2026-12-08T11:54+09:00"
 }
