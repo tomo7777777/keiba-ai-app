@@ -510,13 +510,9 @@
    "n": 12,
    "status": "locked",
    "cand": {
-    "at": "11:07",
-    "kind": "hon",
-    "fav": 2.2,
-    "axis": 11,
-    "name": "コウノノシラトリ",
-    "pop": 3,
-    "odds": 8.5
+    "at": "11:17",
+    "kind": null,
+    "fav": 2.6
    },
    "horses": [
     {
@@ -803,13 +799,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "10:54",
+    "at": "11:17",
     "kind": "ana",
-    "fav": 3.5,
+    "fav": 3.7,
     "axis": 7,
     "name": "エネルゲイア",
     "pop": 8,
-    "odds": 16.5
+    "odds": 21.2
    }
   },
   {
@@ -893,7 +889,13 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "11:17",
+    "kind": null,
+    "fav": 2.7,
+    "skip": "1番人気が2.7倍と強いため穴は見送り"
+   }
   },
   {
    "race_id": "202636120810",
@@ -1324,5 +1326,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-08T11:12+09:00"
+ "updated": "2026-12-08T11:16+09:00"
 }
