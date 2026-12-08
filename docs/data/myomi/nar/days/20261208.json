@@ -1016,9 +1016,9 @@
    "n": 12,
    "status": "locked",
    "cand": {
-    "at": "11:54",
+    "at": "12:03",
     "kind": null,
-    "fav": 2.0
+    "fav": 2.1
    },
    "horses": [
     {
@@ -1377,9 +1377,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "11:40",
-    "kind": null,
-    "fav": 2.9
+    "at": "12:03",
+    "kind": "ana",
+    "fav": 3.3,
+    "axis": 9,
+    "name": "アレグロヴィーヴォ",
+    "pop": 4,
+    "odds": 7.8
    }
   },
   {
@@ -1561,7 +1565,12 @@
    "surface": "ダ",
    "distance": 1500,
    "n": 7,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:03",
+    "kind": null,
+    "fav": 5.6
+   }
   },
   {
    "race_id": "202646120802",
@@ -1822,5 +1831,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-08T11:58+09:00"
+ "updated": "2026-12-08T12:03+09:00"
 }
