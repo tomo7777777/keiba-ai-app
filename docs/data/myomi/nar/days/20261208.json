@@ -1327,9 +1327,9 @@
    "n": 12,
    "status": "locked",
    "cand": {
-    "at": "12:17",
+    "at": "12:27",
     "kind": null,
-    "fav": 2.5
+    "fav": 2.6
    },
    "horses": [
     {
@@ -1616,9 +1616,9 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "12:08",
+    "at": "12:27",
     "kind": null,
-    "fav": 4.3
+    "fav": 2.8
    }
   },
   {
@@ -1668,13 +1668,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "12:03",
-    "kind": "ana",
-    "fav": 3.3,
-    "axis": 9,
-    "name": "アレグロヴィーヴォ",
-    "pop": 4,
-    "odds": 7.8
+    "at": "12:27",
+    "kind": null,
+    "fav": 3.5
    }
   },
   {
@@ -1703,7 +1699,16 @@
    "surface": "ダ",
    "distance": 1600,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:27",
+    "kind": "hon",
+    "fav": 2.0,
+    "axis": 6,
+    "name": "コロッセウム",
+    "pop": 3,
+    "odds": 5.6
+   }
   },
   {
    "race_id": "202636120812",
@@ -1745,7 +1750,13 @@
    "surface": "ダ",
    "distance": 1200,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:27",
+    "kind": null,
+    "fav": 2.9,
+    "skip": "1番人気が2.9倍と強いため穴は見送り"
+   }
   },
   {
    "race_id": "202643120803",
@@ -1756,7 +1767,16 @@
    "surface": "ダ",
    "distance": 1500,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:27",
+    "kind": "ana",
+    "fav": 3.4,
+    "axis": 9,
+    "name": "タケデンプリンセス",
+    "pop": 4,
+    "odds": 7.1
+   }
   },
   {
    "race_id": "202643120804",
@@ -1868,9 +1888,9 @@
    "n": 7,
    "status": "wait",
    "cand": {
-    "at": "12:03",
+    "at": "12:27",
     "kind": null,
-    "fav": 5.6
+    "fav": 1.4
    }
   },
   {
@@ -2153,5 +2173,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-08T12:22+09:00"
+ "updated": "2026-12-08T12:26+09:00"
 }
