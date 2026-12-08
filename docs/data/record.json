@@ -1,10 +1,10 @@
 {
  "strategies": {
   "honmei": {
-   "races": 4,
-   "hit_races": 2,
-   "inv": 1600,
-   "ret": 1440
+   "races": 5,
+   "hit_races": 3,
+   "inv": 2000,
+   "ret": 1630
   }
  },
  "days": [
@@ -43,11 +43,20 @@
     "inv": 400,
     "ret": 1290
    }
+  },
+  {
+   "date": "20261206",
+   "honmei": {
+    "races": 1,
+    "hit_races": 1,
+    "inv": 400,
+    "ret": 190
+   }
   }
  ],
  "marks": {
-  "races": 42,
-  "honmei_win": 12,
-  "honmei_top3": 26
+  "races": 54,
+  "honmei_win": 15,
+  "honmei_top3": 31
  }
 }
