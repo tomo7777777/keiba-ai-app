@@ -2389,13 +2389,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "13:18",
-    "kind": "ana",
-    "fav": 3.2,
-    "axis": 7,
-    "name": "エスカルチャ",
-    "pop": 11,
-    "odds": 19.8
+    "at": "13:37",
+    "kind": null,
+    "fav": 3.2
    }
   },
   {
@@ -2409,9 +2405,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "13:13",
+    "at": "13:37",
     "kind": null,
-    "fav": 4.0
+    "fav": 4.5
    }
   },
   {
@@ -2441,9 +2437,9 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "13:13",
+    "at": "13:37",
     "kind": null,
-    "fav": 2.1
+    "fav": 2.0
    }
   },
   {
@@ -2489,9 +2485,9 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "13:13",
+    "at": "13:37",
     "kind": null,
-    "fav": 2.4
+    "fav": 2.3
    }
   },
   {
@@ -2505,9 +2501,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "13:13",
+    "at": "13:37",
     "kind": null,
-    "fav": 2.6
+    "fav": 3.2
    }
   },
   {
@@ -3102,7 +3098,12 @@
    "surface": "ダ",
    "distance": 920,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "13:37",
+    "kind": null,
+    "fav": 3.9
+   }
   },
   {
    "race_id": "202648120808",
@@ -3160,5 +3161,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-08T13:31+09:00"
+ "updated": "2026-12-08T13:36+09:00"
 }
