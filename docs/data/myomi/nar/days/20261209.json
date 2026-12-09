@@ -1242,9 +1242,9 @@
    "n": 12,
    "status": "locked",
    "cand": {
-    "at": "11:59",
+    "at": "12:09",
     "kind": null,
-    "fav": 1.6
+    "fav": 1.9
    },
    "horses": [
     {
@@ -1603,13 +1603,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "11:44",
+    "at": "12:09",
     "kind": "hon",
-    "fav": 2.9,
+    "fav": 3.2,
     "axis": 8,
     "name": "エイシンヌチマシヌ",
     "pop": 2,
-    "odds": 4.6
+    "odds": 5.0
    }
   },
   {
@@ -1663,7 +1663,13 @@
    "surface": "ダ",
    "distance": 1200,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:09",
+    "kind": null,
+    "fav": 1.7,
+    "skip": "1番人気が1.7倍と強いため穴は見送り"
+   }
   },
   {
    "race_id": "202643120902",
@@ -3255,9 +3261,9 @@
    "n": 11,
    "status": "locked",
    "cand": {
-    "at": "11:59",
+    "at": "12:09",
     "kind": null,
-    "fav": 1.5
+    "fav": 1.2
    },
    "horses": [
     {
@@ -3561,13 +3567,10 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "11:44",
-    "kind": "ana",
-    "fav": 3.5,
-    "axis": 1,
-    "name": "イッツマイビジネス",
-    "pop": 6,
-    "odds": 15.7
+    "at": "12:09",
+    "kind": null,
+    "fav": 2.6,
+    "skip": "1番人気が2.6倍と強いため穴は見送り"
    }
   },
   {
@@ -3599,7 +3602,12 @@
    "surface": "ダ",
    "distance": 1870,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:09",
+    "kind": null,
+    "fav": 1.7
+   }
   },
   {
    "race_id": "202650120912",
@@ -3613,5 +3621,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-09T12:03+09:00"
+ "updated": "2026-12-09T12:08+09:00"
 }
