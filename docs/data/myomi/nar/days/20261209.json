@@ -834,7 +834,7 @@
    "n": 12,
    "status": "locked",
    "cand": {
-    "at": "11:25",
+    "at": "11:35",
     "kind": null,
     "fav": 1.0
    },
@@ -2476,13 +2476,13 @@
    "n": 11,
    "status": "locked",
    "cand": {
-    "at": "11:25",
-    "kind": "ana",
-    "fav": 3.2,
-    "axis": 8,
-    "name": "プレシャスストーン",
-    "pop": 5,
-    "odds": 8.8
+    "at": "11:35",
+    "kind": "hon",
+    "fav": 3.9,
+    "axis": 7,
+    "name": "カイリ",
+    "pop": 2,
+    "odds": 3.9
    },
    "horses": [
     {
@@ -2857,5 +2857,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-09T11:30+09:00"
+ "updated": "2026-12-09T11:34+09:00"
 }
