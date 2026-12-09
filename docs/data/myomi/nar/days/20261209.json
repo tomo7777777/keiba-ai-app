@@ -907,7 +907,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:13",
+    "kind": "hon",
+    "fav": 2.3,
+    "axis": 8,
+    "name": "プレシャスストーン",
+    "pop": 1,
+    "odds": 2.3
+   }
   },
   {
    "race_id": "202650120905",
@@ -918,7 +927,12 @@
    "surface": "ダ",
    "distance": 1870,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:13",
+    "kind": null,
+    "fav": 1.2
+   }
   },
   {
    "race_id": "202650120906",
@@ -998,5 +1012,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-09T10:08+09:00"
+ "updated": "2026-12-09T10:12+09:00"
 }
