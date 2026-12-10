@@ -160,7 +160,16 @@
    "surface": "ダ",
    "distance": 1500,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:41",
+    "kind": "hon",
+    "fav": 1.9,
+    "axis": 5,
+    "name": "モータリゼーション",
+    "pop": 2,
+    "odds": 6.8
+   }
   },
   {
    "race_id": "202648121003",
@@ -530,9 +539,9 @@
    "n": 6,
    "status": "locked",
    "cand": {
-    "at": "10:32",
+    "at": "10:41",
     "kind": null,
-    "fav": 1.4
+    "fav": 1.9
    },
    "horses": [
     {
@@ -683,13 +692,10 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "10:19",
-    "kind": "hon",
-    "fav": 1.9,
-    "axis": 10,
-    "name": "ウインリフレクト",
-    "pop": 2,
-    "odds": 4.3
+    "at": "10:41",
+    "kind": null,
+    "fav": 1.8,
+    "skip": "1番人気が1.8倍と強いため穴は見送り"
    }
   },
   {
@@ -793,5 +799,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-10T10:36+09:00"
+ "updated": "2026-12-10T10:41+09:00"
 }
