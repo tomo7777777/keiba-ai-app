@@ -565,7 +565,16 @@
    "surface": "ダ",
    "distance": 1230,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:19",
+    "kind": "hon",
+    "fav": 1.9,
+    "axis": 10,
+    "name": "ウインリフレクト",
+    "pop": 2,
+    "odds": 4.3
+   }
   },
   {
    "race_id": "202650121006",
@@ -655,5 +664,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-10T10:14+09:00"
+ "updated": "2026-12-10T10:19+09:00"
 }
