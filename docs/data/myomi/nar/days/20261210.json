@@ -143,7 +143,16 @@
    "surface": "ダ",
    "distance": 1500,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:10",
+    "kind": "hon",
+    "fav": 3.0,
+    "axis": 6,
+    "name": "シングンラオウ",
+    "pop": 3,
+    "odds": 4.6
+   }
   },
   {
    "race_id": "202648121002",
@@ -614,5 +623,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-10T10:05+09:00"
+ "updated": "2026-12-10T10:09+09:00"
 }
