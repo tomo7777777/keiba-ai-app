@@ -2386,9 +2386,9 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "12:17",
+    "at": "12:40",
     "kind": null,
-    "fav": 2.1
+    "fav": 2.3
    }
   },
   {
@@ -2416,8 +2416,13 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:40",
+    "kind": null,
+    "fav": 2.0
+   }
   }
  ],
- "updated": "2026-12-10T12:35+09:00"
+ "updated": "2026-12-10T12:40+09:00"
 }
