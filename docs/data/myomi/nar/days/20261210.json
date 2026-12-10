@@ -44,7 +44,16 @@
    "surface": "ダ",
    "distance": 1500,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:21",
+    "kind": "hon",
+    "fav": 3.6,
+    "axis": 2,
+    "name": "ヒロイックバイオ",
+    "pop": 2,
+    "odds": 4.5
+   }
   },
   {
    "race_id": "202643121004",
@@ -55,7 +64,13 @@
    "surface": "ダ",
    "distance": 1200,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:22",
+    "kind": null,
+    "fav": 1.1,
+    "skip": "1番人気が1.1倍と強いため穴は見送り"
+   }
   },
   {
    "race_id": "202643121005",
@@ -209,9 +224,9 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "11:59",
+    "at": "12:22",
     "kind": null,
-    "fav": 1.8
+    "fav": 1.9
    }
   },
   {
@@ -2001,5 +2016,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-10T12:17+09:00"
+ "updated": "2026-12-10T12:21+09:00"
 }
