@@ -495,10 +495,9 @@
     }
    },
    "cand": {
-    "at": "10:05",
+    "at": "10:14",
     "kind": null,
-    "fav": 1.4,
-    "skip": "1番人気が1.4倍と強いため穴は見送り"
+    "fav": 1.5
    }
   },
   {
@@ -510,7 +509,12 @@
    "surface": "ダ",
    "distance": 1700,
    "n": 6,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:14",
+    "kind": null,
+    "fav": 2.4
+   }
   },
   {
    "race_id": "202650121003",
@@ -521,7 +525,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 9,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:14",
+    "kind": "hon",
+    "fav": 1.8,
+    "axis": 6,
+    "name": "バルミーパール",
+    "pop": 1,
+    "odds": 1.8
+   }
   },
   {
    "race_id": "202650121004",
@@ -532,7 +545,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:14",
+    "kind": "hon",
+    "fav": 1.0,
+    "axis": 6,
+    "name": "マイチバイ",
+    "pop": 2,
+    "odds": 10.8
+   }
   },
   {
    "race_id": "202650121005",
@@ -554,7 +576,12 @@
    "surface": "ダ",
    "distance": 820,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:14",
+    "kind": null,
+    "fav": 2.3
+   }
   },
   {
    "race_id": "202650121007",
@@ -565,7 +592,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:14",
+    "kind": null,
+    "fav": 1.6
+   }
   },
   {
    "race_id": "202650121008",
@@ -623,5 +655,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-10T10:09+09:00"
+ "updated": "2026-12-10T10:14+09:00"
 }
