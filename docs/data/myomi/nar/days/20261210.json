@@ -33,7 +33,7 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "12:59",
+    "at": "13:22",
     "kind": null,
     "fav": 3.4
    }
@@ -107,7 +107,12 @@
    "surface": "ダ",
    "distance": 1200,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "13:22",
+    "kind": null,
+    "fav": 2.6
+   }
   },
   {
    "race_id": "202643121007",
@@ -202,13 +207,9 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "12:59",
-    "kind": "hon",
-    "fav": 3.7,
-    "axis": 9,
-    "name": "アルタティール",
-    "pop": 1,
-    "odds": 3.7
+    "at": "13:22",
+    "kind": null,
+    "fav": 4.3
    }
   },
   {
@@ -222,9 +223,9 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "12:59",
+    "at": "13:22",
     "kind": null,
-    "fav": 1.4
+    "fav": 1.5
    }
   },
   {
@@ -2736,9 +2737,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "12:59",
+    "at": "13:22",
     "kind": null,
-    "fav": 3.9
+    "fav": 3.7
    }
   },
   {
@@ -2758,5 +2759,5 @@
    }
   }
  ],
- "updated": "2026-12-10T13:16+09:00"
+ "updated": "2026-12-10T13:21+09:00"
 }
