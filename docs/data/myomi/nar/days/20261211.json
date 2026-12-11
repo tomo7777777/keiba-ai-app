@@ -349,7 +349,16 @@
    "surface": "ダ",
    "distance": 1500,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "11:05",
+    "kind": "hon",
+    "fav": 2.1,
+    "axis": 5,
+    "name": "オンワードセルフ",
+    "pop": 3,
+    "odds": 8.5
+   }
   },
   {
    "race_id": "202648121107",
@@ -1266,5 +1275,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-11T11:00+09:00"
+ "updated": "2026-12-11T11:05+09:00"
 }
