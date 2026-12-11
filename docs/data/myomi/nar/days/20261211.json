@@ -284,7 +284,16 @@
    "surface": "ダ",
    "distance": 1500,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:28",
+    "kind": "hon",
+    "fav": 1.0,
+    "axis": 7,
+    "name": "マサユメ",
+    "pop": 2,
+    "odds": 11.0
+   }
   },
   {
    "race_id": "202648121103",
@@ -295,7 +304,12 @@
    "surface": "ダ",
    "distance": 1500,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:28",
+    "kind": null,
+    "fav": 1.2
+   }
   },
   {
    "race_id": "202648121104",
@@ -616,9 +630,9 @@
     }
    },
    "cand": {
-    "at": "10:18",
+    "at": "10:28",
     "kind": null,
-    "fav": 1.7
+    "fav": 2.2
    }
   },
   {
@@ -630,7 +644,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 8,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:28",
+    "kind": "hon",
+    "fav": 1.0,
+    "axis": 8,
+    "name": "サカキ",
+    "pop": 3,
+    "odds": 33.3
+   }
   },
   {
    "race_id": "202650121103",
@@ -764,5 +787,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-11T10:23+09:00"
+ "updated": "2026-12-11T10:27+09:00"
 }
