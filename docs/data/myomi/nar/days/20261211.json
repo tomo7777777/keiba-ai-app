@@ -662,7 +662,7 @@
    "n": 8,
    "status": "locked",
    "cand": {
-    "at": "10:28",
+    "at": "10:37",
     "kind": "hon",
     "fav": 1.0,
     "axis": 8,
@@ -890,7 +890,13 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:37",
+    "kind": null,
+    "fav": 1.4,
+    "skip": "1番人気が1.4倍と強いため穴は見送り"
+   }
   },
   {
    "race_id": "202650121107",
@@ -901,7 +907,13 @@
    "surface": "ダ",
    "distance": 820,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:37",
+    "kind": null,
+    "fav": 1.2,
+    "skip": "1番人気が1.2倍と強いため穴は見送り"
+   }
   },
   {
    "race_id": "202650121108",
@@ -965,5 +977,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-11T10:32+09:00"
+ "updated": "2026-12-11T10:37+09:00"
 }
