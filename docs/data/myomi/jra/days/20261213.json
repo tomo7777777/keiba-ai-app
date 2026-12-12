@@ -178,7 +178,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 15,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "06:40",
+    "kind": "hon",
+    "fav": 4.0,
+    "axis": 5,
+    "name": "ロードヴェルテクス",
+    "pop": 1,
+    "odds": 4.0
+   }
   },
   {
    "race_id": "202607040404",
@@ -422,5 +431,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-13T06:34+09:00"
+ "updated": "2026-12-13T06:40+09:00"
 }
