@@ -30,9 +30,13 @@
    "n": 9,
    "status": "wait",
    "cand": {
-    "at": "12:22",
-    "kind": null,
-    "fav": 2.2
+    "at": "12:47",
+    "kind": "hon",
+    "fav": 1.7,
+    "axis": 1,
+    "name": "ルビーグラス",
+    "pop": 2,
+    "odds": 5.0
    }
   },
   {
@@ -192,7 +196,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 7,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:47",
+    "kind": null,
+    "fav": 1.3
+   }
   },
   {
    "race_id": "202655121203",
@@ -310,5 +319,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-12T12:35+09:00"
+ "updated": "2026-12-12T12:47+09:00"
 }
