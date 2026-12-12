@@ -166,7 +166,16 @@
    "surface": "ダ",
    "distance": 900,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:29",
+    "kind": "ana",
+    "fav": 3.3,
+    "axis": 7,
+    "name": "ハナイキブンブン",
+    "pop": 7,
+    "odds": 15.7
+   }
   },
   {
    "race_id": "202655121202",
@@ -290,5 +299,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-12T12:22+09:00"
+ "updated": "2026-12-12T12:28+09:00"
 }
