@@ -13,13 +13,10 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "12:10",
-    "kind": "hon",
-    "fav": 3.4,
-    "axis": 3,
-    "name": "エスケーガーネット",
-    "pop": 1,
-    "odds": 3.4
+    "at": "12:35",
+    "kind": null,
+    "fav": 2.4,
+    "skip": "1番人気が2.4倍と強いため穴は見送り"
    }
   },
   {
@@ -49,13 +46,13 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "12:10",
+    "at": "12:35",
     "kind": "hon",
-    "fav": 1.9,
-    "axis": 11,
-    "name": "モトサン",
-    "pop": 2,
-    "odds": 3.6
+    "fav": 1.7,
+    "axis": 6,
+    "name": "タイキエクセロン",
+    "pop": 3,
+    "odds": 5.1
    }
   },
   {
@@ -67,7 +64,16 @@
    "surface": "ダ",
    "distance": 1300,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:35",
+    "kind": "hon",
+    "fav": 1.5,
+    "axis": 7,
+    "name": "ガーデンプランナー",
+    "pop": 1,
+    "odds": 1.5
+   }
   },
   {
    "race_id": "202654121205",
@@ -208,7 +214,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:35",
+    "kind": null,
+    "fav": 2.9
+   }
   },
   {
    "race_id": "202655121205",
@@ -299,5 +310,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-12T12:28+09:00"
+ "updated": "2026-12-12T12:35+09:00"
 }
