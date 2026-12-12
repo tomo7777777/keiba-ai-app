@@ -31,7 +31,12 @@
    "surface": "芝",
    "distance": 1200,
    "n": 16,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "06:29",
+    "kind": null,
+    "fav": 3.9
+   }
   },
   {
    "race_id": "202606050403",
@@ -285,7 +290,7 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "06:07",
+    "at": "06:29",
     "kind": null,
     "fav": 1.9
    }
@@ -412,5 +417,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-13T06:23+09:00"
+ "updated": "2026-12-13T06:29+09:00"
 }
