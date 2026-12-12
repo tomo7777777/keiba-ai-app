@@ -2,7 +2,7 @@
  "demo": false,
  "date": "20261212",
  "fixed_at": "2026-12-12T14:52+09:00",
- "updated": "2026-12-12T16:47+09:00",
+ "updated": "2026-12-12T16:56+09:00",
  "races": [
   {
    "race_id": "202606050311",
@@ -321,7 +321,7 @@
      "mark": ""
     }
    ],
-   "odds_time": "16:47",
+   "odds_time": "16:56",
    "bets": {},
    "confidence": 0.335
   },
@@ -642,7 +642,7 @@
      "mark": "○"
     }
    ],
-   "odds_time": "16:47",
+   "odds_time": "16:56",
    "bets": {},
    "confidence": 0.321
   },
@@ -1001,7 +1001,7 @@
      "mark": ""
     }
    ],
-   "odds_time": "16:47",
+   "odds_time": "16:56",
    "bets": {},
    "confidence": 0.22
   },
@@ -1322,7 +1322,7 @@
      "mark": ""
     }
    ],
-   "odds_time": "16:47",
+   "odds_time": "16:56",
    "bets": {},
    "confidence": 0.16
   },
@@ -1643,7 +1643,7 @@
      "mark": ""
     }
    ],
-   "odds_time": "16:47",
+   "odds_time": "16:56",
    "bets": {},
    "confidence": 0.195
   },
@@ -1831,7 +1831,7 @@
      "mark": ""
     }
    ],
-   "odds_time": "16:47",
+   "odds_time": "16:56",
    "bets": {},
    "confidence": 0.219
   }
