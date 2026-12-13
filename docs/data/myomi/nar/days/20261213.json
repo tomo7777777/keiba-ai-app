@@ -186,13 +186,9 @@
    "n": 8,
    "status": "locked",
    "cand": {
-    "at": "13:16",
-    "kind": "hon",
-    "fav": 1.7,
-    "axis": 1,
-    "name": "カガノクローム",
-    "pop": 2,
-    "odds": 5.4
+    "at": "13:29",
+    "kind": null,
+    "fav": 1.5
    },
    "horses": [
     {
@@ -465,9 +461,9 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "13:03",
+    "at": "13:29",
     "kind": null,
-    "fav": 2.4
+    "fav": 3.1
    }
   },
   {
@@ -514,9 +510,9 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "13:03",
+    "at": "13:29",
     "kind": null,
-    "fav": 2.4
+    "fav": 1.7
    }
   },
   {
@@ -760,5 +756,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-13T13:22+09:00"
+ "updated": "2026-12-13T13:29+09:00"
 }
