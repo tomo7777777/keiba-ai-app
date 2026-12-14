@@ -2407,7 +2407,7 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "13:21",
+    "at": "13:39",
     "kind": null,
     "fav": 1.0
    }
@@ -2479,13 +2479,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "13:16",
+    "at": "13:39",
     "kind": "hon",
-    "fav": 4.1,
+    "fav": 4.5,
     "axis": 4,
     "name": "ハクシンマルペンサ",
     "pop": 2,
-    "odds": 4.2
+    "odds": 4.6
    }
   },
   {
@@ -2531,7 +2531,7 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "13:16",
+    "at": "13:39",
     "kind": null,
     "fav": 1.7
    }
@@ -2701,9 +2701,9 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "13:16",
+    "at": "13:39",
     "kind": null,
-    "fav": 1.8
+    "fav": 1.6
    }
   },
   {
@@ -2717,7 +2717,7 @@
    "n": 9,
    "status": "wait",
    "cand": {
-    "at": "13:16",
+    "at": "13:39",
     "kind": null,
     "fav": 1.2
    }
@@ -2751,7 +2751,16 @@
    "surface": "ダ",
    "distance": 1500,
    "n": 9,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "13:39",
+    "kind": "hon",
+    "fav": 2.0,
+    "axis": 6,
+    "name": "ミスキャサリン",
+    "pop": 2,
+    "odds": 2.4
+   }
   },
   {
    "race_id": "202646121407",
@@ -2809,5 +2818,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-14T13:34+09:00"
+ "updated": "2026-12-14T13:39+09:00"
 }
