@@ -1473,13 +1473,9 @@
    "n": 11,
    "status": "locked",
    "cand": {
-    "at": "12:20",
-    "kind": "hon",
-    "fav": 1.4,
-    "axis": 2,
-    "name": "ホウオウルバン",
-    "pop": 2,
-    "odds": 5.8
+    "at": "12:29",
+    "kind": null,
+    "fav": 1.0
    },
    "horses": [
     {
@@ -1733,7 +1729,7 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "12:06",
+    "at": "12:29",
     "kind": null,
     "fav": 2.2,
     "skip": "1番人気が2.2倍と強いため穴は見送り"
@@ -1876,7 +1872,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 8,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:29",
+    "kind": null,
+    "fav": 1.2
+   }
   },
   {
    "race_id": "202645121404",
@@ -2020,9 +2021,9 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "12:06",
+    "at": "12:29",
     "kind": null,
-    "fav": 1.4
+    "fav": 3.6
    }
   },
   {
@@ -2034,7 +2035,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 9,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:29",
+    "kind": null,
+    "fav": 2.6
+   }
   },
   {
    "race_id": "202646121405",
@@ -2114,5 +2120,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-14T12:24+09:00"
+ "updated": "2026-12-14T12:29+09:00"
 }
