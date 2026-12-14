@@ -3783,13 +3783,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "14:46",
+    "at": "15:10",
     "kind": "ana",
-    "fav": 3.8,
+    "fav": 4.4,
     "axis": 1,
     "name": "アオイノユメ",
-    "pop": 4,
-    "odds": 7.4
+    "pop": 5,
+    "odds": 8.6
    }
   },
   {
@@ -4022,9 +4022,9 @@
    "n": 10,
    "status": "locked",
    "cand": {
-    "at": "15:01",
+    "at": "15:10",
     "kind": null,
-    "fav": 3.0
+    "fav": 2.3
    },
    "horses": [
     {
@@ -4247,9 +4247,9 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "15:01",
+    "at": "15:10",
     "kind": null,
-    "fav": 1.8
+    "fav": 1.7
    }
   },
   {
@@ -4920,13 +4920,9 @@
    "n": 8,
    "status": "locked",
    "cand": {
-    "at": "15:01",
-    "kind": "hon",
-    "fav": 1.4,
-    "axis": 8,
-    "name": "クレバーピコ",
-    "pop": 2,
-    "odds": 5.0
+    "at": "15:10",
+    "kind": null,
+    "fav": 1.3
    },
    "horses": [
     {
@@ -5204,5 +5200,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-14T15:05+09:00"
+ "updated": "2026-12-14T15:10+09:00"
 }
