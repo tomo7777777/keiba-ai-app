@@ -1782,13 +1782,9 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "12:01",
-    "kind": "hon",
-    "fav": 1.0,
-    "axis": 7,
-    "name": "ボルカンバル",
-    "pop": 3,
-    "odds": 17.4
+    "at": "12:24",
+    "kind": null,
+    "fav": 1.1
    }
   },
   {
@@ -1817,7 +1813,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:24",
+    "kind": "ana",
+    "fav": 4.1,
+    "axis": 11,
+    "name": "ラグドール",
+    "pop": 5,
+    "odds": 10.8
+   }
   },
   {
    "race_id": "202636121412",
@@ -1855,7 +1860,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:24",
+    "kind": null,
+    "fav": 1.5
+   }
   },
   {
    "race_id": "202645121403",
@@ -1992,7 +2002,12 @@
    "surface": "ダ",
    "distance": 1500,
    "n": 9,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:24",
+    "kind": null,
+    "fav": 3.1
+   }
   },
   {
    "race_id": "202646121403",
@@ -2099,5 +2114,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-14T12:19+09:00"
+ "updated": "2026-12-14T12:24+09:00"
 }
