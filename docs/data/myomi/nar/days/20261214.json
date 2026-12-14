@@ -562,9 +562,13 @@
     }
    },
    "cand": {
-    "at": "10:27",
-    "kind": null,
-    "fav": 1.4
+    "at": "10:37",
+    "kind": "hon",
+    "fav": 2.1,
+    "axis": 8,
+    "name": "リマーカブル",
+    "pop": 3,
+    "odds": 7.3
    }
   },
   {
@@ -640,7 +644,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 8,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:37",
+    "kind": null,
+    "fav": 1.8
+   }
   },
   {
    "race_id": "202636121408",
@@ -651,7 +660,12 @@
    "surface": "ダ",
    "distance": 1600,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:37",
+    "kind": null,
+    "fav": 2.4
+   }
   },
   {
    "race_id": "202636121409",
@@ -951,5 +965,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-14T10:32+09:00"
+ "updated": "2026-12-14T10:36+09:00"
 }
