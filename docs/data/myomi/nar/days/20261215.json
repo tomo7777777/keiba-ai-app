@@ -1446,7 +1446,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "11:53",
+    "kind": "hon",
+    "fav": 1.9,
+    "axis": 3,
+    "name": "リコーブルーアイ",
+    "pop": 2,
+    "odds": 5.4
+   }
   },
   {
    "race_id": "202636121511",
@@ -2401,9 +2410,13 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "11:43",
-    "kind": null,
-    "fav": 2.1
+    "at": "11:53",
+    "kind": "hon",
+    "fav": 1.8,
+    "axis": 3,
+    "name": "アルデナイン",
+    "pop": 2,
+    "odds": 5.0
    }
   },
   {
@@ -2503,5 +2516,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-15T11:47+09:00"
+ "updated": "2026-12-15T11:52+09:00"
 }
