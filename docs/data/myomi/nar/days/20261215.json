@@ -1489,9 +1489,9 @@
    "n": 12,
    "status": "locked",
    "cand": {
-    "at": "12:07",
+    "at": "12:16",
     "kind": null,
-    "fav": 1.8
+    "fav": 1.6
    },
    "horses": [
     {
@@ -1846,13 +1846,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "11:53",
+    "at": "12:17",
     "kind": "hon",
-    "fav": 1.9,
+    "fav": 2.0,
     "axis": 3,
     "name": "リコーブルーアイ",
-    "pop": 2,
-    "odds": 5.4
+    "pop": 3,
+    "odds": 5.9
    }
   },
   {
@@ -1906,7 +1906,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 6,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:17",
+    "kind": null,
+    "fav": 1.4
+   }
   },
   {
    "race_id": "202645121503",
@@ -1917,7 +1922,12 @@
    "surface": "ダ",
    "distance": 900,
    "n": 8,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:17",
+    "kind": null,
+    "fav": 1.8
+   }
   },
   {
    "race_id": "202645121504",
@@ -3082,8 +3092,13 @@
    "surface": "ダ",
    "distance": 800,
    "n": 7,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:17",
+    "kind": null,
+    "fav": 3.2
+   }
   }
  ],
- "updated": "2026-12-15T12:11+09:00"
+ "updated": "2026-12-15T12:16+09:00"
 }
