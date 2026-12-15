@@ -225,6 +225,13 @@
     "at": "10:17",
     "kind": null,
     "fav": 2.0
+   },
+   "ev": {
+    "at": "10:22",
+    "tickets": [],
+    "sel": null,
+    "fav": 2.4,
+    "v": 2
    }
   },
   {
@@ -815,7 +822,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 8,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:22",
+    "kind": null,
+    "fav": 1.1
+   }
   },
   {
    "race_id": "202647121504",
@@ -905,5 +917,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-15T10:17+09:00"
+ "updated": "2026-12-15T10:22+09:00"
 }
