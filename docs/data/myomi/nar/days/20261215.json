@@ -2353,9 +2353,9 @@
    "n": 9,
    "status": "locked",
    "cand": {
-    "at": "13:38",
+    "at": "13:47",
     "kind": null,
-    "fav": 2.8
+    "fav": 3.2
    },
    "horses": [
     {
@@ -2549,9 +2549,9 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "13:38",
+    "at": "13:47",
     "kind": null,
-    "fav": 1.2
+    "fav": 1.3
    }
   },
   {
@@ -2991,7 +2991,7 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "13:38",
+    "at": "13:48",
     "kind": "hon",
     "fav": 2.6,
     "axis": 7,
@@ -3043,9 +3043,9 @@
    "n": 9,
    "status": "wait",
    "cand": {
-    "at": "13:23",
+    "at": "13:48",
     "kind": null,
-    "fav": 1.8
+    "fav": 1.9
    }
   },
   {
@@ -3073,7 +3073,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 7,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "13:48",
+    "kind": null,
+    "fav": 1.4
+   }
   },
   {
    "race_id": "202646121508",
@@ -4721,5 +4726,5 @@
    }
   }
  ],
- "updated": "2026-12-15T13:42+09:00"
+ "updated": "2026-12-15T13:47+09:00"
 }
