@@ -3880,7 +3880,7 @@
    "n": 12,
    "status": "locked",
    "cand": {
-    "at": "16:02",
+    "at": "16:11",
     "kind": null,
     "fav": 2.1
    },
@@ -4169,13 +4169,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "16:02",
-    "kind": "hon",
-    "fav": 3.7,
-    "axis": 3,
-    "name": "ミヤコプレジール",
-    "pop": 3,
-    "odds": 5.8
+    "at": "16:11",
+    "kind": "ana",
+    "fav": 3.5,
+    "axis": 2,
+    "name": "ファルヴォーレ",
+    "pop": 5,
+    "odds": 11.7
    }
   },
   {
@@ -5987,7 +5987,12 @@
    "surface": "ダ",
    "distance": 1600,
    "n": 14,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "16:11",
+    "kind": null,
+    "fav": 1.8
+   }
   },
   {
    "race_id": "202645121612",
@@ -12933,9 +12938,13 @@
    "n": 11,
    "status": "locked",
    "cand": {
-    "at": "16:02",
-    "kind": null,
-    "fav": 3.0
+    "at": "16:11",
+    "kind": "ana",
+    "fav": 3.3,
+    "axis": 4,
+    "name": "ロードシャマール",
+    "pop": 5,
+    "odds": 11.8
    },
    "horses": [
     {
@@ -13179,5 +13188,5 @@
    }
   }
  ],
- "updated": "2026-12-16T16:06+09:00"
+ "updated": "2026-12-16T16:11+09:00"
 }
