@@ -2,30 +2,30 @@
  "bets": {
   "fuku": {
    "label": "複勝 軸",
-   "races": 72,
-   "hit_races": 15,
-   "inv": 7200,
-   "ret": 4380
+   "races": 73,
+   "hit_races": 16,
+   "inv": 7300,
+   "ret": 4680
   },
   "wide": {
    "label": "ワイド 軸-相手3頭",
-   "races": 72,
+   "races": 73,
    "hit_races": 15,
-   "inv": 21600,
+   "inv": 21900,
    "ret": 13780
   },
   "umaren": {
    "label": "馬連 軸-相手5頭",
-   "races": 72,
-   "hit_races": 7,
-   "inv": 36000,
-   "ret": 12370
+   "races": 73,
+   "hit_races": 8,
+   "inv": 36500,
+   "ret": 16600
   },
   "sanfuku": {
    "label": "3連複 軸1頭-相手4頭",
-   "races": 72,
+   "races": 73,
    "hit_races": 6,
-   "inv": 43200,
+   "inv": 43800,
    "ret": 15060
   }
  },
@@ -875,35 +875,35 @@
    "date": "20261216",
    "bets": {
     "fuku": {
-     "races": 2,
-     "hit_races": 1,
-     "inv": 200,
-     "ret": 310
+     "races": 3,
+     "hit_races": 2,
+     "inv": 300,
+     "ret": 610
     },
     "wide": {
-     "races": 2,
+     "races": 3,
      "hit_races": 1,
-     "inv": 600,
+     "inv": 900,
      "ret": 410
     },
     "umaren": {
-     "races": 2,
-     "hit_races": 0,
-     "inv": 1000,
-     "ret": 0
+     "races": 3,
+     "hit_races": 1,
+     "inv": 1500,
+     "ret": 4230
     },
     "sanfuku": {
-     "races": 2,
+     "races": 3,
      "hit_races": 1,
-     "inv": 1200,
+     "inv": 1800,
      "ret": 2400
     }
    }
   }
  ],
- "races": 1191,
- "axis_top3": 16,
- "axis_n": 72,
+ "races": 1192,
+ "axis_top3": 17,
+ "axis_n": 73,
  "ev_old": {
   "ana": {
    "label": "穴レース ワイド",
@@ -964,5 +964,5 @@
    "ret": 0
   }
  },
- "updated": "2026-12-16T18:32+09:00"
+ "updated": "2026-12-16T18:37+09:00"
 }
