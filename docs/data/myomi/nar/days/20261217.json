@@ -181,7 +181,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 9,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:10",
+    "kind": "hon",
+    "fav": 1.6,
+    "axis": 3,
+    "name": "ミスマリーゴールド",
+    "pop": 2,
+    "odds": 5.8
+   }
   },
   {
    "race_id": "202647121705",
@@ -192,7 +201,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 8,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:10",
+    "kind": null,
+    "fav": 2.0
+   }
   },
   {
    "race_id": "202647121706",
@@ -584,7 +598,13 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:10",
+    "kind": null,
+    "fav": 1.1,
+    "skip": "1番人気が1.1倍と強いため穴は見送り"
+   }
   },
   {
    "race_id": "202650121705",
@@ -595,7 +615,13 @@
    "surface": "ダ",
    "distance": 1230,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:10",
+    "kind": null,
+    "fav": 1.2,
+    "skip": "1番人気が1.2倍と強いため穴は見送り"
+   }
   },
   {
    "race_id": "202650121706",
@@ -675,5 +701,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-17T10:05+09:00"
+ "updated": "2026-12-17T10:10+09:00"
 }
