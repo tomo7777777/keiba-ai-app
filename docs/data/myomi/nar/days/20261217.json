@@ -33,7 +33,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 7,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:07",
+    "kind": "hon",
+    "fav": 1.7,
+    "axis": 1,
+    "name": "ベアブレーズ",
+    "pop": 1,
+    "odds": 1.7
+   }
   },
   {
    "race_id": "202645121704",
@@ -1054,9 +1063,9 @@
    "n": 9,
    "status": "locked",
    "cand": {
-    "at": "11:57",
+    "at": "12:07",
     "kind": null,
-    "fav": 2.9
+    "fav": 3.2
    },
    "horses": [
     {
@@ -1250,7 +1259,7 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "11:58",
+    "at": "12:07",
     "kind": null,
     "fav": 1.5
    }
@@ -1335,7 +1344,7 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "11:43",
+    "at": "12:07",
     "kind": null,
     "fav": 2.1
    }
@@ -3041,13 +3050,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "11:43",
+    "at": "12:07",
     "kind": "hon",
-    "fav": 2.2,
+    "fav": 2.1,
     "axis": 1,
     "name": "スターアイセーラ",
     "pop": 3,
-    "odds": 6.5
+    "odds": 6.9
    }
   },
   {
@@ -3075,7 +3084,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:07",
+    "kind": null,
+    "fav": 2.5
+   }
   },
   {
    "race_id": "202650121712",
@@ -3089,5 +3103,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-17T12:02+09:00"
+ "updated": "2026-12-17T12:06+09:00"
 }
