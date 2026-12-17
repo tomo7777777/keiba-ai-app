@@ -345,9 +345,9 @@
    "n": 7,
    "status": "locked",
    "cand": {
-    "at": "14:32",
+    "at": "14:42",
     "kind": null,
-    "fav": 1.5
+    "fav": 1.6
    },
    "horses": [
     {
@@ -554,7 +554,7 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "14:18",
+    "at": "14:42",
     "kind": null,
     "fav": 2.0
    }
@@ -3092,9 +3092,9 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "14:28",
+    "at": "14:42",
     "kind": null,
-    "fav": 2.0
+    "fav": 1.9
    }
   },
   {
@@ -6071,9 +6071,9 @@
    "n": 12,
    "status": "locked",
    "cand": {
-    "at": "14:32",
+    "at": "14:42",
     "kind": null,
-    "fav": 1.5
+    "fav": 1.7
    },
    "horses": [
     {
@@ -6360,9 +6360,9 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "14:32",
+    "at": "14:42",
     "kind": null,
-    "fav": 1.0
+    "fav": 1.1
    }
   },
   {
@@ -6392,11 +6392,15 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "14:18",
-    "kind": null,
-    "fav": 1.9
+    "at": "14:42",
+    "kind": "hon",
+    "fav": 1.9,
+    "axis": 4,
+    "name": "エナアスコット",
+    "pop": 2,
+    "odds": 5.4
    }
   }
  ],
- "updated": "2026-12-17T14:36+09:00"
+ "updated": "2026-12-17T14:42+09:00"
 }
