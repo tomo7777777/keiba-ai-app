@@ -171,7 +171,7 @@
    "n": 16,
    "status": "wait",
    "cand": {
-    "at": "06:41",
+    "at": "07:03",
     "kind": null,
     "fav": 3.0
    }
@@ -332,7 +332,16 @@
    "surface": "ダ",
    "distance": 1800,
    "n": 15,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "07:03",
+    "kind": "ana",
+    "fav": 4.2,
+    "axis": 10,
+    "name": "ローザセレステ",
+    "pop": 7,
+    "odds": 12.5
+   }
   },
   {
    "race_id": "202609050505",
@@ -423,5 +432,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-19T06:57+09:00"
+ "updated": "2026-12-19T07:03+09:00"
 }
