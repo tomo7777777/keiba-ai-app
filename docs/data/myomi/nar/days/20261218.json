@@ -1318,10 +1318,9 @@
    "n": 7,
    "status": "locked",
    "cand": {
-    "at": "12:27",
+    "at": "12:36",
     "kind": null,
-    "fav": 2.1,
-    "skip": "1番人気が2.1倍と強いため穴は見送り"
+    "fav": 2.6
    },
    "horses": [
     {
@@ -1463,7 +1462,7 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "12:27",
+    "at": "12:36",
     "kind": null,
     "fav": 1.0
    }
@@ -1543,13 +1542,13 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "12:13",
-    "kind": "ana",
-    "fav": 3.6,
-    "axis": 1,
-    "name": "マリアナジャズ",
-    "pop": 4,
-    "odds": 7.0
+    "at": "12:36",
+    "kind": "hon",
+    "fav": 4.0,
+    "axis": 6,
+    "name": "サンセットベリー",
+    "pop": 3,
+    "odds": 5.1
    }
   },
   {
@@ -3029,13 +3028,13 @@
    "n": 12,
    "status": "locked",
    "cand": {
-    "at": "12:27",
-    "kind": "hon",
-    "fav": 2.6,
-    "axis": 7,
-    "name": "ミスターエヌ",
-    "pop": 2,
-    "odds": 3.2
+    "at": "12:36",
+    "kind": "ana",
+    "fav": 3.0,
+    "axis": 8,
+    "name": "イタリックタイプ",
+    "pop": 5,
+    "odds": 15.9
    },
    "horses": [
     {
@@ -3410,8 +3409,14 @@
    "surface": "ダ",
    "distance": 1230,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:36",
+    "kind": null,
+    "fav": 2.6,
+    "skip": "1番人気が2.6倍と強いため穴は見送り"
+   }
   }
  ],
- "updated": "2026-12-18T12:31+09:00"
+ "updated": "2026-12-18T12:36+09:00"
 }
