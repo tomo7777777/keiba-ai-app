@@ -565,13 +565,9 @@
    "n": 7,
    "status": "locked",
    "cand": {
-    "at": "10:45",
-    "kind": "hon",
-    "fav": 2.3,
-    "axis": 5,
-    "name": "ウインアリス",
-    "pop": 2,
-    "odds": 2.4
+    "at": "10:54",
+    "kind": null,
+    "fav": 2.6
    },
    "horses": [
     {
@@ -713,9 +709,9 @@
    "n": 7,
    "status": "wait",
    "cand": {
-    "at": "10:31",
+    "at": "10:54",
     "kind": null,
-    "fav": 2.1
+    "fav": 1.9
    }
   },
   {
@@ -1118,9 +1114,9 @@
    "n": 5,
    "status": "locked",
    "cand": {
-    "at": "10:45",
+    "at": "10:54",
     "kind": null,
-    "fav": 2.4
+    "fav": 2.2
    },
    "horses": [
     {
@@ -1238,9 +1234,9 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "10:31",
+    "at": "10:54",
     "kind": null,
-    "fav": 4.0
+    "fav": 4.2
    }
   },
   {
@@ -1365,5 +1361,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-18T10:49+09:00"
+ "updated": "2026-12-18T10:54+09:00"
 }
