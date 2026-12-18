@@ -320,7 +320,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 8,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:12",
+    "kind": null,
+    "fav": 1.4
+   }
   },
   {
    "race_id": "202647121806",
@@ -331,7 +336,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 7,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:12",
+    "kind": null,
+    "fav": 2.5
+   }
   },
   {
    "race_id": "202647121807",
@@ -682,7 +692,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:12",
+    "kind": "hon",
+    "fav": 1.0,
+    "axis": 2,
+    "name": "シェナグレース",
+    "pop": 3,
+    "odds": 45.4
+   }
   },
   {
    "race_id": "202650121806",
@@ -762,5 +781,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-18T10:07+09:00"
+ "updated": "2026-12-18T10:11+09:00"
 }
