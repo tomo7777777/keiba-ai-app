@@ -11,7 +11,12 @@
    "surface": "ダ",
    "distance": 900,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:07",
+    "kind": null,
+    "fav": 2.1
+   }
   },
   {
    "race_id": "202645121802",
@@ -33,7 +38,12 @@
    "surface": "ダ",
    "distance": 1500,
    "n": 9,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:08",
+    "kind": null,
+    "fav": 1.1
+   }
   },
   {
    "race_id": "202645121804",
@@ -1206,13 +1216,10 @@
    "n": 7,
    "status": "wait",
    "cand": {
-    "at": "11:58",
-    "kind": "hon",
+    "at": "12:07",
+    "kind": null,
     "fav": 1.9,
-    "axis": 2,
-    "name": "モーニングフジ",
-    "pop": 1,
-    "odds": 1.9
+    "skip": "1番人気が1.9倍と強いため穴は見送り"
    }
   },
   {
@@ -2651,10 +2658,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "11:44",
+    "at": "12:07",
     "kind": null,
-    "fav": 2.4,
-    "skip": "1番人気が2.4倍と強いため穴は見送り"
+    "fav": 2.3
    }
   },
   {
@@ -2702,13 +2708,13 @@
    "n": 9,
    "status": "wait",
    "cand": {
-    "at": "11:44",
+    "at": "12:07",
     "kind": "hon",
-    "fav": 1.4,
+    "fav": 1.6,
     "axis": 8,
     "name": "ミリオングローリー",
-    "pop": 3,
-    "odds": 6.2
+    "pop": 2,
+    "odds": 4.8
    }
   },
   {
@@ -2757,5 +2763,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-18T12:02+09:00"
+ "updated": "2026-12-18T12:07+09:00"
 }
