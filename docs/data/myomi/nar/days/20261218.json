@@ -276,6 +276,13 @@
     "at": "10:07",
     "kind": null,
     "fav": 1.2
+   },
+   "ev": {
+    "at": "10:16",
+    "tickets": [],
+    "sel": null,
+    "fav": 1.8,
+    "v": 2
    }
   },
   {
@@ -352,7 +359,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 8,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:17",
+    "kind": null,
+    "fav": 1.0
+   }
   },
   {
    "race_id": "202647121808",
@@ -629,10 +641,13 @@
     }
    },
    "cand": {
-    "at": "10:07",
-    "kind": null,
-    "fav": 1.1,
-    "skip": "1番人気が1.1倍と強いため穴は見送り"
+    "at": "10:16",
+    "kind": "ana",
+    "fav": 3.5,
+    "axis": 1,
+    "name": "ミライチケット",
+    "pop": 5,
+    "odds": 7.2
    }
   },
   {
@@ -646,9 +661,9 @@
    "n": 5,
    "status": "wait",
    "cand": {
-    "at": "10:07",
+    "at": "10:16",
     "kind": null,
-    "fav": 2.0
+    "fav": 1.0
    }
   },
   {
@@ -723,7 +738,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 8,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:17",
+    "kind": "hon",
+    "fav": 2.0,
+    "axis": 5,
+    "name": "ユイノオトコヤマ",
+    "pop": 2,
+    "odds": 4.8
+   }
   },
   {
    "race_id": "202650121808",
@@ -781,5 +805,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-18T10:11+09:00"
+ "updated": "2026-12-18T10:16+09:00"
 }
