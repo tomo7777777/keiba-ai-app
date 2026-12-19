@@ -13,7 +13,7 @@
    "n": 11,
    "status": "locked",
    "cand": {
-    "at": "14:27",
+    "at": "14:38",
     "kind": null,
     "fav": 1.4
    },
@@ -321,9 +321,9 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "14:16",
+    "at": "14:38",
     "kind": null,
-    "fav": 3.1
+    "fav": 2.7
    }
   },
   {
@@ -354,13 +354,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "14:16",
+    "at": "14:38",
     "kind": "hon",
-    "fav": 2.8,
+    "fav": 2.5,
     "axis": 4,
     "name": "フウリンカザン",
     "pop": 2,
-    "odds": 4.2
+    "odds": 4.5
    }
   },
   {
@@ -446,7 +446,7 @@
    "n": 9,
    "status": "wait",
    "cand": {
-    "at": "14:16",
+    "at": "14:38",
     "kind": null,
     "fav": 1.0
    }
@@ -462,13 +462,13 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "14:16",
+    "at": "14:38",
     "kind": "hon",
-    "fav": 3.2,
+    "fav": 3.0,
     "axis": 9,
     "name": "コッチャン",
-    "pop": 2,
-    "odds": 4.7
+    "pop": 1,
+    "odds": 3.0
    }
   },
   {
@@ -533,7 +533,12 @@
    "surface": "ダ",
    "distance": 1300,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "14:38",
+    "kind": null,
+    "fav": 2.8
+   }
   },
   {
    "race_id": "202655121908",
@@ -580,5 +585,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-19T14:32+09:00"
+ "updated": "2026-12-19T14:38+09:00"
 }
