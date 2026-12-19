@@ -13,9 +13,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "12:15",
+    "at": "12:37",
     "kind": null,
-    "fav": 2.5
+    "fav": 2.1
    }
   },
   {
@@ -63,7 +63,12 @@
    "surface": "ダ",
    "distance": 1600,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:37",
+    "kind": null,
+    "fav": 3.2
+   }
   },
   {
    "race_id": "202654121905",
@@ -164,13 +169,10 @@
    "n": 9,
    "status": "wait",
    "cand": {
-    "at": "12:15",
-    "kind": "hon",
-    "fav": 3.7,
-    "axis": 5,
-    "name": "ダバイスピーディ",
-    "pop": 1,
-    "odds": 3.7
+    "at": "12:37",
+    "kind": null,
+    "fav": 2.4,
+    "skip": "1番人気が2.4倍と強いため穴は見送り"
    }
   },
   {
@@ -294,5 +296,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-19T12:32+09:00"
+ "updated": "2026-12-19T12:37+09:00"
 }
