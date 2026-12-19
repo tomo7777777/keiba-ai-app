@@ -29,9 +29,9 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "12:43",
+    "at": "13:05",
     "kind": null,
-    "fav": 2.0
+    "fav": 2.1
    }
   },
   {
@@ -213,7 +213,16 @@
    "surface": "ダ",
    "distance": 1800,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "13:05",
+    "kind": "ana",
+    "fav": 4.0,
+    "axis": 3,
+    "name": "ノーブルビーチ",
+    "pop": 9,
+    "odds": 27.2
+   }
   },
   {
    "race_id": "202655121905",
@@ -293,5 +302,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-19T12:59+09:00"
+ "updated": "2026-12-19T13:05+09:00"
 }
