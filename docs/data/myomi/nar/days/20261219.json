@@ -76,7 +76,12 @@
    "surface": "ダ",
    "distance": 1600,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "13:10",
+    "kind": null,
+    "fav": 2.7
+   }
   },
   {
    "race_id": "202654121906",
@@ -183,7 +188,7 @@
    "n": 9,
    "status": "wait",
    "cand": {
-    "at": "12:48",
+    "at": "13:10",
     "kind": null,
     "fav": 1.2
    }
@@ -199,9 +204,13 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "12:48",
-    "kind": null,
-    "fav": 2.5
+    "at": "13:10",
+    "kind": "hon",
+    "fav": 2.5,
+    "axis": 9,
+    "name": "コッチャン",
+    "pop": 2,
+    "odds": 4.4
    }
   },
   {
@@ -302,5 +311,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-19T13:05+09:00"
+ "updated": "2026-12-19T13:10+09:00"
 }
