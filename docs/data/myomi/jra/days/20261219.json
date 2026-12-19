@@ -580,9 +580,9 @@
    "n": 16,
    "status": "locked",
    "cand": {
-    "at": "09:23",
+    "at": "09:34",
     "kind": null,
-    "fav": 3.1
+    "fav": 2.5
    },
    "horses": [
     {
@@ -1152,9 +1152,9 @@
    "n": 16,
    "status": "locked",
    "cand": {
-    "at": "09:23",
+    "at": "09:34",
     "kind": null,
-    "fav": 2.3
+    "fav": 2.2
    },
    "horses": [
     {
@@ -1703,5 +1703,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-19T09:28+09:00"
+ "updated": "2026-12-19T09:34+09:00"
 }
