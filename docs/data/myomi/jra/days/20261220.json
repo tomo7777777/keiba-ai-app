@@ -1,0 +1,402 @@
+{
+ "circuit": "jra",
+ "date": "20261220",
+ "races": [
+  {
+   "race_id": "202606050601",
+   "place": "中山",
+   "r": 1,
+   "name": "2歳未勝利",
+   "start": "09:50",
+   "surface": "ダ",
+   "distance": 1200,
+   "n": 16,
+   "status": "wait",
+   "cand": {
+    "at": "07:40",
+    "kind": null,
+    "fav": 2.1
+   }
+  },
+  {
+   "race_id": "202606050602",
+   "place": "中山",
+   "r": 2,
+   "name": "2歳未勝利",
+   "start": "10:20",
+   "surface": "ダ",
+   "distance": 1800,
+   "n": 16,
+   "status": "wait"
+  },
+  {
+   "race_id": "202606050603",
+   "place": "中山",
+   "r": 3,
+   "name": "2歳未勝利",
+   "start": "10:50",
+   "surface": "芝",
+   "distance": 1800,
+   "n": 16,
+   "status": "wait"
+  },
+  {
+   "race_id": "202606050605",
+   "place": "中山",
+   "r": 5,
+   "name": "2歳新馬",
+   "start": "12:10",
+   "surface": "芝",
+   "distance": 1600,
+   "n": 16,
+   "status": "wait"
+  },
+  {
+   "race_id": "202606050606",
+   "place": "中山",
+   "r": 6,
+   "name": "2歳新馬",
+   "start": "12:40",
+   "surface": "ダ",
+   "distance": 1200,
+   "n": 15,
+   "status": "wait"
+  },
+  {
+   "race_id": "202606050607",
+   "place": "中山",
+   "r": 7,
+   "name": "2歳未勝利",
+   "start": "13:10",
+   "surface": "芝",
+   "distance": 1600,
+   "n": 16,
+   "status": "wait"
+  },
+  {
+   "race_id": "202606050608",
+   "place": "中山",
+   "r": 8,
+   "name": "3歳以上1勝クラス",
+   "start": "13:40",
+   "surface": "ダ",
+   "distance": 1800,
+   "n": 16,
+   "status": "wait"
+  },
+  {
+   "race_id": "202606050609",
+   "place": "中山",
+   "r": 9,
+   "name": "チバテレ杯",
+   "start": "14:10",
+   "surface": "芝",
+   "distance": 2000,
+   "n": 18,
+   "status": "wait"
+  },
+  {
+   "race_id": "202606050610",
+   "place": "中山",
+   "r": 10,
+   "name": "北総S",
+   "start": "14:45",
+   "surface": "ダ",
+   "distance": 1800,
+   "n": 10,
+   "status": "wait"
+  },
+  {
+   "race_id": "202606050611",
+   "place": "中山",
+   "r": 11,
+   "name": "ディセンバーS",
+   "start": "15:20",
+   "surface": "芝",
+   "distance": 1800,
+   "n": 16,
+   "status": "wait"
+  },
+  {
+   "race_id": "202606050612",
+   "place": "中山",
+   "r": 12,
+   "name": "3歳以上2勝クラス",
+   "start": "16:15",
+   "surface": "芝",
+   "distance": 1600,
+   "n": 15,
+   "status": "wait"
+  },
+  {
+   "race_id": "202607040601",
+   "place": "中京",
+   "r": 1,
+   "name": "2歳未勝利",
+   "start": "09:40",
+   "surface": "ダ",
+   "distance": 1800,
+   "n": 14,
+   "status": "wait",
+   "cand": {
+    "at": "07:40",
+    "kind": null,
+    "fav": 1.5
+   }
+  },
+  {
+   "race_id": "202607040602",
+   "place": "中京",
+   "r": 2,
+   "name": "3歳以上1勝クラス",
+   "start": "10:10",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 16,
+   "status": "wait"
+  },
+  {
+   "race_id": "202607040603",
+   "place": "中京",
+   "r": 3,
+   "name": "3歳以上1勝クラス",
+   "start": "10:40",
+   "surface": "ダ",
+   "distance": 1900,
+   "n": 16,
+   "status": "wait"
+  },
+  {
+   "race_id": "202607040604",
+   "place": "中京",
+   "r": 4,
+   "name": "2歳未勝利",
+   "start": "11:10",
+   "surface": "芝",
+   "distance": 1400,
+   "n": 18,
+   "status": "wait"
+  },
+  {
+   "race_id": "202607040605",
+   "place": "中京",
+   "r": 5,
+   "name": "2歳新馬",
+   "start": "12:00",
+   "surface": "芝",
+   "distance": 1400,
+   "n": 17,
+   "status": "wait"
+  },
+  {
+   "race_id": "202607040606",
+   "place": "中京",
+   "r": 6,
+   "name": "3歳以上1勝クラス",
+   "start": "12:30",
+   "surface": "ダ",
+   "distance": 1800,
+   "n": 16,
+   "status": "wait"
+  },
+  {
+   "race_id": "202607040607",
+   "place": "中京",
+   "r": 7,
+   "name": "3歳以上1勝クラス",
+   "start": "13:00",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 16,
+   "status": "wait"
+  },
+  {
+   "race_id": "202607040608",
+   "place": "中京",
+   "r": 8,
+   "name": "3歳以上1勝クラス",
+   "start": "13:30",
+   "surface": "芝",
+   "distance": 1600,
+   "n": 16,
+   "status": "wait"
+  },
+  {
+   "race_id": "202607040609",
+   "place": "中京",
+   "r": 9,
+   "name": "寒椿賞",
+   "start": "14:00",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 16,
+   "status": "wait"
+  },
+  {
+   "race_id": "202607040610",
+   "place": "中京",
+   "r": 10,
+   "name": "名古屋日刊スポーツ杯",
+   "start": "14:35",
+   "surface": "芝",
+   "distance": 2000,
+   "n": 14,
+   "status": "wait"
+  },
+  {
+   "race_id": "202607040611",
+   "place": "中京",
+   "r": 11,
+   "name": "コールドムーンS",
+   "start": "15:10",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 16,
+   "status": "wait"
+  },
+  {
+   "race_id": "202607040612",
+   "place": "中京",
+   "r": 12,
+   "name": "尾張特別",
+   "start": "16:00",
+   "surface": "芝",
+   "distance": 1400,
+   "n": 18,
+   "status": "wait"
+  },
+  {
+   "race_id": "202609050601",
+   "place": "阪神",
+   "r": 1,
+   "name": "2歳未勝利",
+   "start": "10:00",
+   "surface": "ダ",
+   "distance": 1800,
+   "n": 10,
+   "status": "wait"
+  },
+  {
+   "race_id": "202609050602",
+   "place": "阪神",
+   "r": 2,
+   "name": "2歳未勝利",
+   "start": "10:30",
+   "surface": "ダ",
+   "distance": 1200,
+   "n": 16,
+   "status": "wait"
+  },
+  {
+   "race_id": "202609050603",
+   "place": "阪神",
+   "r": 3,
+   "name": "2歳未勝利",
+   "start": "11:00",
+   "surface": "芝",
+   "distance": 1600,
+   "n": 18,
+   "status": "wait"
+  },
+  {
+   "race_id": "202609050604",
+   "place": "阪神",
+   "r": 4,
+   "name": "2歳未勝利",
+   "start": "11:30",
+   "surface": "ダ",
+   "distance": 1800,
+   "n": 10,
+   "status": "wait"
+  },
+  {
+   "race_id": "202609050605",
+   "place": "阪神",
+   "r": 5,
+   "name": "2歳新馬",
+   "start": "12:20",
+   "surface": "芝",
+   "distance": 1800,
+   "n": 13,
+   "status": "wait"
+  },
+  {
+   "race_id": "202609050606",
+   "place": "阪神",
+   "r": 6,
+   "name": "2歳新馬",
+   "start": "12:50",
+   "surface": "芝",
+   "distance": 1200,
+   "n": 14,
+   "status": "wait"
+  },
+  {
+   "race_id": "202609050607",
+   "place": "阪神",
+   "r": 7,
+   "name": "3歳以上1勝クラス",
+   "start": "13:20",
+   "surface": "芝",
+   "distance": 2200,
+   "n": 18,
+   "status": "wait"
+  },
+  {
+   "race_id": "202609050608",
+   "place": "阪神",
+   "r": 8,
+   "name": "3歳以上2勝クラス",
+   "start": "13:50",
+   "surface": "ダ",
+   "distance": 1800,
+   "n": 13,
+   "status": "wait"
+  },
+  {
+   "race_id": "202609050609",
+   "place": "阪神",
+   "r": 9,
+   "name": "御影S",
+   "start": "14:20",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 12,
+   "status": "wait"
+  },
+  {
+   "race_id": "202609050610",
+   "place": "阪神",
+   "r": 10,
+   "name": "ベテルギウスS",
+   "start": "15:00",
+   "surface": "ダ",
+   "distance": 1800,
+   "n": 16,
+   "status": "wait"
+  },
+  {
+   "race_id": "202609050611",
+   "place": "阪神",
+   "r": 11,
+   "name": "朝日杯FS",
+   "start": "15:40",
+   "surface": "芝",
+   "distance": 1600,
+   "n": 18,
+   "status": "wait"
+  },
+  {
+   "race_id": "202609050612",
+   "place": "阪神",
+   "r": 12,
+   "name": "六甲アイランドS",
+   "start": "16:25",
+   "surface": "芝",
+   "distance": 1400,
+   "n": 18,
+   "status": "wait"
+  }
+ ],
+ "updated": "2026-12-20T07:40+09:00"
+}
