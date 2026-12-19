@@ -43,7 +43,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:10",
+    "kind": "ana",
+    "fav": 3.7,
+    "axis": 4,
+    "name": "メイショウユウゲン",
+    "pop": 8,
+    "odds": 13.2
+   }
   },
   {
    "race_id": "202654121904",
@@ -266,5 +275,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-19T11:58+09:00"
+ "updated": "2026-12-19T12:09+09:00"
 }
