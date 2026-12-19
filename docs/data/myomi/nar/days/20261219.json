@@ -3593,9 +3593,9 @@
    "n": 8,
    "status": "locked",
    "cand": {
-    "at": "19:40",
+    "at": "19:49",
     "kind": null,
-    "fav": 1.2
+    "fav": 1.1
    },
    "horses": [
     {
@@ -7434,13 +7434,9 @@
    "n": 9,
    "status": "locked",
    "cand": {
-    "at": "19:40",
-    "kind": "ana",
-    "fav": 3.1,
-    "axis": 8,
-    "name": "ボブズヤアンクル",
-    "pop": 8,
-    "odds": 25.2
+    "at": "19:49",
+    "kind": null,
+    "fav": 2.2
    },
    "horses": [
     {
@@ -7634,11 +7630,11 @@
    "n": 14,
    "status": "wait",
    "cand": {
-    "at": "19:40",
+    "at": "19:49",
     "kind": null,
-    "fav": 1.8
+    "fav": 2.0
    }
   }
  ],
- "updated": "2026-12-19T19:40+09:00"
+ "updated": "2026-12-19T19:48+09:00"
 }
