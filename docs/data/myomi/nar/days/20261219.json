@@ -13,9 +13,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "11:53",
+    "at": "12:15",
     "kind": null,
-    "fav": 2.4
+    "fav": 2.5
    }
   },
   {
@@ -162,7 +162,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 9,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:15",
+    "kind": "hon",
+    "fav": 3.7,
+    "axis": 5,
+    "name": "ダバイスピーディ",
+    "pop": 1,
+    "odds": 3.7
+   }
   },
   {
    "race_id": "202655121902",
@@ -275,5 +284,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-19T12:09+09:00"
+ "updated": "2026-12-19T12:15+09:00"
 }
