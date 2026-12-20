@@ -959,13 +959,9 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "11:09",
-    "kind": "hon",
-    "fav": 2.4,
-    "axis": 5,
-    "name": "キタノアルテミス",
-    "pop": 2,
-    "odds": 5.1
+    "at": "11:35",
+    "kind": null,
+    "fav": 3.2
    }
   },
   {
@@ -1090,7 +1086,12 @@
    "surface": "ダ",
    "distance": 1600,
    "n": 6,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "11:35",
+    "kind": null,
+    "fav": 2.5
+   }
   },
   {
    "race_id": "202654122002",
@@ -1324,5 +1325,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-20T11:28+09:00"
+ "updated": "2026-12-20T11:34+09:00"
 }
