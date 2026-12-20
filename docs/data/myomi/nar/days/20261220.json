@@ -1422,10 +1422,13 @@
    "n": 9,
    "status": "locked",
    "cand": {
-    "at": "12:24",
-    "kind": null,
-    "fav": 1.9,
-    "skip": "1番人気が1.9倍と強いため穴は見送り"
+    "at": "12:37",
+    "kind": "hon",
+    "fav": 2.9,
+    "axis": 2,
+    "name": "ヴィーナスキック",
+    "pop": 2,
+    "odds": 5.1
    },
    "horses": [
     {
@@ -1619,10 +1622,13 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "12:12",
-    "kind": null,
-    "fav": 2.9,
-    "skip": "1番人気が2.9倍と強いため穴は見送り"
+    "at": "12:37",
+    "kind": "ana",
+    "fav": 3.1,
+    "axis": 3,
+    "name": "セイカフォルゴーレ",
+    "pop": 6,
+    "odds": 10.6
    }
   },
   {
@@ -1656,13 +1662,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "12:12",
-    "kind": "hon",
-    "fav": 2.6,
-    "axis": 5,
-    "name": "エイシンヌチマシヌ",
-    "pop": 1,
-    "odds": 2.6
+    "at": "12:37",
+    "kind": null,
+    "fav": 2.8
    }
   },
   {
@@ -1771,7 +1773,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:37",
+    "kind": null,
+    "fav": 1.9
+   }
   },
   {
    "race_id": "202654122004",
@@ -1870,7 +1877,16 @@
    "surface": "ダ",
    "distance": 1300,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:37",
+    "kind": "hon",
+    "fav": 1.9,
+    "axis": 5,
+    "name": "コールリッジ",
+    "pop": 2,
+    "odds": 4.5
+   }
   },
   {
    "race_id": "202655122002",
@@ -1983,5 +1999,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-20T12:30+09:00"
+ "updated": "2026-12-20T12:37+09:00"
 }
