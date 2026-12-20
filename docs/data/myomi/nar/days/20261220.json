@@ -4614,9 +4614,9 @@
    "n": 12,
    "status": "locked",
    "cand": {
-    "at": "16:31",
+    "at": "16:39",
     "kind": null,
-    "fav": 2.3
+    "fav": 2.1
    },
    "horses": [
     {
@@ -5870,13 +5870,9 @@
    "n": 11,
    "status": "locked",
    "cand": {
-    "at": "16:31",
-    "kind": "hon",
-    "fav": 2.2,
-    "axis": 2,
-    "name": "スノープリンス",
-    "pop": 2,
-    "odds": 3.6
+    "at": "16:39",
+    "kind": null,
+    "fav": 1.7
    },
    "horses": [
     {
@@ -6130,9 +6126,9 @@
    "n": 7,
    "status": "wait",
    "cand": {
-    "at": "16:14",
+    "at": "16:39",
     "kind": null,
-    "fav": 2.4
+    "fav": 2.6
    }
   },
   {
@@ -6220,7 +6216,13 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "16:39",
+    "kind": null,
+    "fav": 2.4,
+    "skip": "1番人気が2.4倍と強いため穴は見送り"
+   }
   },
   {
    "race_id": "202654122011",
@@ -7210,9 +7212,9 @@
    "n": 8,
    "status": "locked",
    "cand": {
-    "at": "16:31",
+    "at": "16:39",
     "kind": null,
-    "fav": 1.0
+    "fav": 1.4
    },
    "horses": [
     {
@@ -7379,9 +7381,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "16:31",
+    "at": "16:39",
     "kind": null,
-    "fav": 2.8
+    "fav": 2.3
    }
   },
   {
@@ -7458,7 +7460,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "16:39",
+    "kind": null,
+    "fav": 2.8
+   }
   },
   {
    "race_id": "202655122011",
@@ -7472,5 +7479,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-20T16:31+09:00"
+ "updated": "2026-12-20T16:39+09:00"
 }
