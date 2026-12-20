@@ -2196,13 +2196,13 @@
    "n": 11,
    "status": "locked",
    "cand": {
-    "at": "13:29",
+    "at": "13:41",
     "kind": "hon",
-    "fav": 4.2,
+    "fav": 3.2,
     "axis": 1,
     "name": "キタノヴァリュー",
     "pop": 3,
-    "odds": 5.7
+    "odds": 5.8
    },
    "horses": [
     {
@@ -2493,13 +2493,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "13:17",
+    "at": "13:41",
     "kind": "ana",
-    "fav": 5.7,
+    "fav": 5.9,
     "axis": 7,
     "name": "アニマルクィーン",
-    "pop": 4,
-    "odds": 7.6
+    "pop": 5,
+    "odds": 8.3
    }
   },
   {
@@ -2553,9 +2553,9 @@
    "n": 6,
    "status": "wait",
    "cand": {
-    "at": "13:17",
+    "at": "13:41",
     "kind": null,
-    "fav": 2.4
+    "fav": 2.6
    }
   },
   {
@@ -2615,7 +2615,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 7,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "13:41",
+    "kind": null,
+    "fav": 3.6
+   }
   },
   {
    "race_id": "202654122006",
@@ -2730,7 +2735,7 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "13:17",
+    "at": "13:41",
     "kind": null,
     "fav": 2.7
    }
@@ -2838,5 +2843,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-20T13:34+09:00"
+ "updated": "2026-12-20T13:40+09:00"
 }
