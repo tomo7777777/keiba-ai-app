@@ -1813,13 +1813,13 @@
    "n": 10,
    "status": "locked",
    "cand": {
-    "at": "12:50",
-    "kind": "ana",
-    "fav": 3.5,
-    "axis": 10,
-    "name": "エイシンシームレス",
-    "pop": 7,
-    "odds": 17.2
+    "at": "13:03",
+    "kind": "hon",
+    "fav": 3.9,
+    "axis": 2,
+    "name": "ロッサヴィール",
+    "pop": 1,
+    "odds": 3.9
    },
    "horses": [
     {
@@ -2134,7 +2134,16 @@
    "surface": "ダ",
    "distance": 1600,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "13:03",
+    "kind": "hon",
+    "fav": 2.3,
+    "axis": 9,
+    "name": "トサノデイジー",
+    "pop": 2,
+    "odds": 5.2
+   }
   },
   {
    "race_id": "202654122001",
@@ -2427,5 +2436,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-20T12:57+09:00"
+ "updated": "2026-12-20T13:03+09:00"
 }
