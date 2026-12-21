@@ -1377,9 +1377,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "11:23",
-    "kind": null,
-    "fav": 2.6
+    "at": "11:45",
+    "kind": "hon",
+    "fav": 2.4,
+    "axis": 6,
+    "name": "セイシークエンス",
+    "pop": 2,
+    "odds": 5.5
    }
   },
   {
@@ -1393,13 +1397,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "11:23",
+    "at": "11:45",
     "kind": "ana",
     "fav": 3.0,
     "axis": 10,
     "name": "ベラジオホープ",
     "pop": 5,
-    "odds": 9.0
+    "odds": 9.2
    }
   },
   {
@@ -1413,13 +1417,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "11:23",
+    "at": "11:46",
     "kind": "hon",
-    "fav": 4.5,
+    "fav": 4.7,
     "axis": 8,
     "name": "コルヴィーナ",
     "pop": 3,
-    "odds": 5.9
+    "odds": 6.1
    }
   },
   {
@@ -1447,7 +1451,16 @@
    "surface": "ダ",
    "distance": 1600,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "11:46",
+    "kind": "hon",
+    "fav": 1.2,
+    "axis": 10,
+    "name": "ロッソ",
+    "pop": 3,
+    "odds": 10.8
+   }
   },
   {
    "race_id": "202636122111",
@@ -1895,13 +1908,13 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "11:23",
+    "at": "11:46",
     "kind": "hon",
-    "fav": 1.6,
+    "fav": 1.5,
     "axis": 4,
     "name": "アドミレリッチー",
     "pop": 3,
-    "odds": 8.1
+    "odds": 8.9
    }
   },
   {
@@ -2168,5 +2181,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-21T11:41+09:00"
+ "updated": "2026-12-21T11:45+09:00"
 }
