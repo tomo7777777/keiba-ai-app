@@ -575,13 +575,10 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "10:41",
-    "kind": "hon",
-    "fav": 2.0,
-    "axis": 9,
-    "name": "キトゥンズルンバ",
-    "pop": 1,
-    "odds": 2.0
+    "at": "10:50",
+    "kind": null,
+    "fav": 2.8,
+    "skip": "1番人気が2.8倍と強いため穴は見送り"
    }
   },
   {
@@ -744,9 +741,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "10:27",
+    "at": "10:50",
     "kind": null,
-    "fav": 1.1
+    "fav": 1.7
    }
   },
   {
@@ -758,7 +755,16 @@
    "surface": "ダ",
    "distance": 800,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:51",
+    "kind": "hon",
+    "fav": 1.0,
+    "axis": 8,
+    "name": "アンナロード",
+    "pop": 3,
+    "odds": 150.8
+   }
   },
   {
    "race_id": "202642122104",
@@ -801,7 +807,12 @@
    "surface": "ダ",
    "distance": 1500,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:51",
+    "kind": null,
+    "fav": 2.9
+   }
   },
   {
    "race_id": "202642122107",
@@ -1143,5 +1154,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-21T10:45+09:00"
+ "updated": "2026-12-21T10:50+09:00"
 }
