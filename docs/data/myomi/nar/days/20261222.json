@@ -228,7 +228,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:45",
+    "kind": null,
+    "fav": 4.0
+   }
   },
   {
    "race_id": "202646122206",
@@ -696,13 +701,13 @@
    "n": 8,
    "status": "locked",
    "cand": {
-    "at": "10:36",
+    "at": "10:45",
     "kind": "hon",
-    "fav": 1.4,
+    "fav": 1.0,
     "axis": 4,
     "name": "シャッタースピード",
     "pop": 2,
-    "odds": 6.9
+    "odds": 21.0
    },
    "horses": [
     {
@@ -1017,5 +1022,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-22T10:40+09:00"
+ "updated": "2026-12-22T10:45+09:00"
 }
