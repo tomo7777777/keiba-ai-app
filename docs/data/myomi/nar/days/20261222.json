@@ -11,7 +11,16 @@
    "surface": "ダ",
    "distance": 800,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:12",
+    "kind": "ana",
+    "fav": 4.4,
+    "axis": 5,
+    "name": "サンヨウコイノボリ",
+    "pop": 4,
+    "odds": 6.4
+   }
   },
   {
    "race_id": "202642122202",
@@ -755,5 +764,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-22T10:07+09:00"
+ "updated": "2026-12-22T10:12+09:00"
 }
