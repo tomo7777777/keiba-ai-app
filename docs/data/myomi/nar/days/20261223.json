@@ -338,7 +338,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:44",
+    "kind": null,
+    "fav": 1.9
+   }
   },
   {
    "race_id": "202648122302",
@@ -873,9 +878,9 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "10:35",
+    "at": "10:44",
     "kind": null,
-    "fav": 2.4
+    "fav": 2.3
    }
   },
   {
@@ -942,13 +947,13 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "10:21",
+    "at": "10:44",
     "kind": "hon",
-    "fav": 1.5,
+    "fav": 2.2,
     "axis": 2,
     "name": "エイシンジコクテン",
     "pop": 1,
-    "odds": 1.5
+    "odds": 2.2
    }
   },
   {
@@ -1016,5 +1021,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-23T10:39+09:00"
+ "updated": "2026-12-23T10:44+09:00"
 }
