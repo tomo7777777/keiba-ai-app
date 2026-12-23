@@ -27,7 +27,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:26",
+    "kind": "ana",
+    "fav": 3.0,
+    "axis": 7,
+    "name": "エレノアサンライズ",
+    "pop": 9,
+    "odds": 22.4
+   }
   },
   {
    "race_id": "202642122303",
@@ -164,7 +173,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 8,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:26",
+    "kind": null,
+    "fav": 1.0
+   }
   },
   {
    "race_id": "202646122303",
@@ -628,9 +642,9 @@
     }
    },
    "cand": {
-    "at": "10:17",
+    "at": "10:26",
     "kind": null,
-    "fav": 2.3
+    "fav": 2.4
    }
   },
   {
@@ -797,5 +811,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-23T10:21+09:00"
+ "updated": "2026-12-23T10:26+09:00"
 }
