@@ -84,7 +84,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:40",
+    "kind": null,
+    "fav": 1.9
+   }
   },
   {
    "race_id": "202642122306",
@@ -699,9 +704,9 @@
    "n": 8,
    "status": "locked",
    "cand": {
-    "at": "10:31",
+    "at": "10:40",
     "kind": null,
-    "fav": 2.6
+    "fav": 2.2
    },
    "horses": [
     {
@@ -884,9 +889,13 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "10:17",
-    "kind": null,
-    "fav": 3.2
+    "at": "10:40",
+    "kind": "hon",
+    "fav": 1.5,
+    "axis": 2,
+    "name": "インノータイム",
+    "pop": 3,
+    "odds": 8.0
    }
   },
   {
@@ -917,9 +926,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "10:17",
+    "at": "10:40",
     "kind": null,
-    "fav": 2.1
+    "fav": 2.0
    }
   },
   {
@@ -1007,5 +1016,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-23T10:35+09:00"
+ "updated": "2026-12-23T10:39+09:00"
 }
