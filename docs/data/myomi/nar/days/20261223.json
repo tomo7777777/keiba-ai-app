@@ -644,9 +644,13 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "10:12",
-    "kind": null,
-    "fav": 2.6
+    "at": "10:21",
+    "kind": "hon",
+    "fav": 3.4,
+    "axis": 6,
+    "name": "ハッピーコールズ",
+    "pop": 1,
+    "odds": 3.4
    }
   },
   {
@@ -726,7 +730,16 @@
    "surface": "ダ",
    "distance": 1230,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:21",
+    "kind": "hon",
+    "fav": 1.5,
+    "axis": 2,
+    "name": "エイシンジコクテン",
+    "pop": 1,
+    "odds": 1.5
+   }
   },
   {
    "race_id": "202650122308",
@@ -784,5 +797,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-23T10:16+09:00"
+ "updated": "2026-12-23T10:21+09:00"
 }
