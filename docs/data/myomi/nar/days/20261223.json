@@ -11,7 +11,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:12",
+    "kind": null,
+    "fav": 2.6
+   }
   },
   {
    "race_id": "202642122302",
@@ -143,7 +148,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:12",
+    "kind": null,
+    "fav": 4.2
+   }
   },
   {
    "race_id": "202646122302",
@@ -632,7 +642,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 8,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:12",
+    "kind": null,
+    "fav": 2.6
+   }
   },
   {
    "race_id": "202650122303",
@@ -643,7 +658,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:12",
+    "kind": "hon",
+    "fav": 1.5,
+    "axis": 9,
+    "name": "ヴィクトリーアイ",
+    "pop": 1,
+    "odds": 1.5
+   }
   },
   {
    "race_id": "202650122304",
@@ -665,7 +689,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:12",
+    "kind": null,
+    "fav": 2.2
+   }
   },
   {
    "race_id": "202650122306",
@@ -745,5 +774,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-23T10:07+09:00"
+ "updated": "2026-12-23T10:12+09:00"
 }
