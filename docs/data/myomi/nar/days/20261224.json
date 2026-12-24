@@ -13,10 +13,9 @@
    "n": 12,
    "status": "locked",
    "cand": {
-    "at": "11:42",
+    "at": "11:51",
     "kind": null,
-    "fav": 1.7,
-    "skip": "1番人気が1.7倍と強いため穴は見送り"
+    "fav": 1.8
    },
    "horses": [
     {
@@ -303,13 +302,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "11:42",
-    "kind": "hon",
-    "fav": 4.6,
+    "at": "11:51",
+    "kind": "ana",
+    "fav": 5.1,
     "axis": 5,
     "name": "プリンセスパリー",
-    "pop": 1,
-    "odds": 4.6
+    "pop": 4,
+    "odds": 6.6
    }
   },
   {
@@ -379,13 +378,13 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "11:28",
-    "kind": "ana",
-    "fav": 5.0,
-    "axis": 4,
-    "name": "ココリハクタク",
-    "pop": 5,
-    "odds": 6.9
+    "at": "11:51",
+    "kind": "hon",
+    "fav": 3.4,
+    "axis": 3,
+    "name": "ラグーンリバティ",
+    "pop": 1,
+    "odds": 3.4
    }
   },
   {
@@ -414,7 +413,16 @@
    "surface": "ダ",
    "distance": 1500,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "11:51",
+    "kind": "ana",
+    "fav": 4.2,
+    "axis": 11,
+    "name": "メラ",
+    "pop": 6,
+    "odds": 10.5
+   }
   },
   {
    "race_id": "202642122409",
@@ -592,13 +600,9 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "11:28",
-    "kind": "ana",
-    "fav": 4.5,
-    "axis": 3,
-    "name": "クリノゴージャス",
-    "pop": 7,
-    "odds": 11.6
+    "at": "11:51",
+    "kind": null,
+    "fav": 4.6
    }
   },
   {
@@ -1811,7 +1815,7 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "11:28",
+    "at": "11:51",
     "kind": null,
     "fav": 1.0,
     "skip": "1番人気が1.0倍と強いため穴は見送り"
@@ -1857,5 +1861,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-24T11:46+09:00"
+ "updated": "2026-12-24T11:51+09:00"
 }
