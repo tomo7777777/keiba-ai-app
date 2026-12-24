@@ -1525,7 +1525,12 @@
    "surface": "ダ",
    "distance": 800,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "13:08",
+    "kind": null,
+    "fav": 1.2
+   }
   },
   {
    "race_id": "202642122411",
@@ -1608,9 +1613,9 @@
    "n": 7,
    "status": "wait",
    "cand": {
-    "at": "12:45",
+    "at": "13:08",
     "kind": null,
-    "fav": 1.5
+    "fav": 1.7
    }
   },
   {
@@ -1784,7 +1789,16 @@
    "surface": "ダ",
    "distance": 1700,
    "n": 9,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "13:08",
+    "kind": "ana",
+    "fav": 3.3,
+    "axis": 7,
+    "name": "ナラティヴハーピー",
+    "pop": 7,
+    "odds": 23.7
+   }
   },
   {
    "race_id": "202648122407",
@@ -3545,7 +3559,7 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "12:59",
+    "at": "13:08",
     "kind": null,
     "fav": 1.6
    }
@@ -3633,5 +3647,5 @@
    }
   }
  ],
- "updated": "2026-12-24T13:03+09:00"
+ "updated": "2026-12-24T13:08+09:00"
 }
