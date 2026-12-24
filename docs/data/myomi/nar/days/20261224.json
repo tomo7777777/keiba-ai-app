@@ -61,7 +61,12 @@
    "surface": "ダ",
    "distance": 1500,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:15",
+    "kind": null,
+    "fav": 1.6
+   }
   },
   {
    "race_id": "202642122406",
@@ -602,10 +607,9 @@
     }
    },
    "cand": {
-    "at": "10:06",
+    "at": "10:15",
     "kind": null,
-    "fav": 2.1,
-    "skip": "1番人気が2.1倍と強いため穴は見送り"
+    "fav": 1.8
    }
   },
   {
@@ -682,7 +686,12 @@
    "surface": "ダ",
    "distance": 1230,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:15",
+    "kind": null,
+    "fav": 2.6
+   }
   },
   {
    "race_id": "202650122407",
@@ -693,7 +702,12 @@
    "surface": "ダ",
    "distance": 1230,
    "n": 8,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:15",
+    "kind": null,
+    "fav": 1.8
+   }
   },
   {
    "race_id": "202650122408",
@@ -751,5 +765,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-24T10:10+09:00"
+ "updated": "2026-12-24T10:15+09:00"
 }
