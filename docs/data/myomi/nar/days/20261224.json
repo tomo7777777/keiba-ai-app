@@ -3630,9 +3630,13 @@
    "n": 13,
    "status": "locked",
    "cand": {
-    "at": "16:01",
-    "kind": null,
-    "fav": 5.5
+    "at": "16:10",
+    "kind": "ana",
+    "fav": 5.4,
+    "axis": 6,
+    "name": "ブライティアブエナ",
+    "pop": 11,
+    "odds": 19.4
    },
    "horses": [
     {
@@ -3954,7 +3958,7 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "16:01",
+    "at": "16:11",
     "kind": null,
     "fav": 1.2
    }
@@ -5237,9 +5241,9 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "15:46",
+    "at": "16:11",
     "kind": null,
-    "fav": 1.9
+    "fav": 1.8
    }
   },
   {
@@ -5269,9 +5273,13 @@
    "n": 14,
    "status": "wait",
    "cand": {
-    "at": "15:46",
-    "kind": null,
-    "fav": 3.2
+    "at": "16:11",
+    "kind": "ana",
+    "fav": 3.1,
+    "axis": 14,
+    "name": "モンゲーヴィーナス",
+    "pop": 8,
+    "odds": 13.8
    }
   },
   {
@@ -5315,7 +5323,12 @@
    "surface": "ダ",
    "distance": 2600,
    "n": 9,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "16:11",
+    "kind": null,
+    "fav": 2.6
+   }
   },
   {
    "race_id": "202644122411",
@@ -7084,13 +7097,13 @@
    "n": 9,
    "status": "wait",
    "cand": {
-    "at": "16:01",
+    "at": "16:11",
     "kind": "ana",
     "fav": 3.0,
     "axis": 7,
     "name": "ナラティヴハーピー",
     "pop": 5,
-    "odds": 12.3
+    "odds": 12.4
    }
   },
   {
@@ -7137,9 +7150,9 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "15:46",
+    "at": "16:11",
     "kind": null,
-    "fav": 2.4
+    "fav": 2.3
    }
   },
   {
@@ -10700,7 +10713,7 @@
    "n": 12,
    "status": "locked",
    "cand": {
-    "at": "16:01",
+    "at": "16:11",
     "kind": null,
     "fav": 1.4
    },
@@ -10979,5 +10992,5 @@
    }
   }
  ],
- "updated": "2026-12-24T16:05+09:00"
+ "updated": "2026-12-24T16:10+09:00"
 }
