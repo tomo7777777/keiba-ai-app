@@ -107,7 +107,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:42",
+    "kind": "hon",
+    "fav": 3.6,
+    "axis": 1,
+    "name": "トーヤマノゴールド",
+    "pop": 1,
+    "odds": 3.6
+   }
   },
   {
    "race_id": "202642122407",
@@ -307,7 +316,7 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "10:20",
+    "at": "10:42",
     "kind": null,
     "fav": 3.8
    }
@@ -935,5 +944,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-24T10:37+09:00"
+ "updated": "2026-12-24T10:42+09:00"
 }
