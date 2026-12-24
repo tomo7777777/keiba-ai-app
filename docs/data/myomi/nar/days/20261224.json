@@ -53,9 +53,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "10:28",
-    "kind": null,
-    "fav": 3.8
+    "at": "10:51",
+    "kind": "ana",
+    "fav": 4.6,
+    "axis": 8,
+    "name": "ティーズブロンシュ",
+    "pop": 4,
+    "odds": 7.1
    }
   },
   {
@@ -69,7 +73,7 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "10:28",
+    "at": "10:51",
     "kind": "hon",
     "fav": 2.4,
     "axis": 2,
@@ -330,7 +334,12 @@
    "surface": "ダ",
    "distance": 1500,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:51",
+    "kind": null,
+    "fav": 2.6
+   }
   },
   {
    "race_id": "202648122403",
@@ -940,5 +949,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-24T10:46+09:00"
+ "updated": "2026-12-24T10:51+09:00"
 }
