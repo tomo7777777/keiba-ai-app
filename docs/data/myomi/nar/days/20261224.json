@@ -1009,13 +1009,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "12:25",
+    "at": "12:45",
     "kind": "hon",
-    "fav": 3.1,
+    "fav": 3.3,
     "axis": 2,
     "name": "ウチュウノキボウ",
     "pop": 1,
-    "odds": 3.1
+    "odds": 3.3
    }
   },
   {
@@ -1201,7 +1201,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 7,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:45",
+    "kind": null,
+    "fav": 1.5
+   }
   },
   {
    "race_id": "202644122405",
@@ -2640,9 +2645,9 @@
    "n": 9,
    "status": "locked",
    "cand": {
-    "at": "12:35",
+    "at": "12:44",
     "kind": null,
-    "fav": 1.9
+    "fav": 1.5
    },
    "horses": [
     {
@@ -2836,9 +2841,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "12:35",
-    "kind": null,
-    "fav": 2.9
+    "at": "12:45",
+    "kind": "hon",
+    "fav": 3.2,
+    "axis": 5,
+    "name": "トレーサー",
+    "pop": 1,
+    "odds": 3.2
    }
   },
   {
@@ -2938,5 +2947,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-24T12:39+09:00"
+ "updated": "2026-12-24T12:44+09:00"
 }
