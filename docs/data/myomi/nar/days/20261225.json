@@ -29,7 +29,7 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "10:26",
+    "at": "10:49",
     "kind": null,
     "fav": 1.1
    }
@@ -45,13 +45,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "10:26",
-    "kind": "ana",
-    "fav": 4.2,
-    "axis": 10,
-    "name": "フェスティヴニーサ",
-    "pop": 4,
-    "odds": 6.7
+    "at": "10:49",
+    "kind": "hon",
+    "fav": 1.5,
+    "axis": 2,
+    "name": "ハクサンミレイ",
+    "pop": 3,
+    "odds": 9.7
    }
   },
   {
@@ -316,10 +316,10 @@
    "n": 9,
    "status": "wait",
    "cand": {
-    "at": "10:26",
+    "at": "10:49",
     "kind": null,
-    "fav": 1.1,
-    "skip": "1番人気が1.1倍と強いため穴は見送り"
+    "fav": 1.0,
+    "skip": "1番人気が1.0倍と強いため穴は見送り"
    }
   },
   {
@@ -331,7 +331,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:49",
+    "kind": "hon",
+    "fav": 2.9,
+    "axis": 3,
+    "name": "ロングサクセション",
+    "pop": 3,
+    "odds": 5.8
+   }
   },
   {
    "race_id": "202646122504",
@@ -468,9 +477,9 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "10:26",
+    "at": "10:49",
     "kind": null,
-    "fav": 1.8
+    "fav": 1.5
    }
   },
   {
@@ -509,7 +518,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 8,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:49",
+    "kind": null,
+    "fav": 1.1
+   }
   },
   {
    "race_id": "202648122506",
@@ -589,5 +603,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-25T10:40+09:00"
+ "updated": "2026-12-25T10:48+09:00"
 }
