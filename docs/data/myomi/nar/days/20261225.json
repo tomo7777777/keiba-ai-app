@@ -3227,7 +3227,7 @@
    "n": 7,
    "status": "wait",
    "cand": {
-    "at": "14:32",
+    "at": "14:41",
     "kind": null,
     "fav": 2.2
    }
@@ -3243,7 +3243,7 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "14:17",
+    "at": "14:41",
     "kind": null,
     "fav": 1.8
    }
@@ -5402,13 +5402,13 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "14:17",
+    "at": "14:41",
     "kind": "hon",
-    "fav": 1.4,
+    "fav": 1.1,
     "axis": 8,
     "name": "フェスティヴカレン",
-    "pop": 2,
-    "odds": 6.7
+    "pop": 3,
+    "odds": 10.5
    }
   },
   {
@@ -5493,7 +5493,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "14:41",
+    "kind": null,
+    "fav": 1.4
+   }
   },
   {
    "race_id": "202648122501",
@@ -7012,13 +7017,13 @@
    "n": 9,
    "status": "wait",
    "cand": {
-    "at": "14:17",
+    "at": "14:41",
     "kind": "ana",
     "fav": 3.3,
     "axis": 9,
     "name": "バンシイハーピー",
     "pop": 6,
-    "odds": 10.6
+    "odds": 11.0
    }
   },
   {
@@ -7106,5 +7111,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-25T14:36+09:00"
+ "updated": "2026-12-25T14:41+09:00"
 }
