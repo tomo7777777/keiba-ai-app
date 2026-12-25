@@ -253,7 +253,7 @@
    "n": 10,
    "status": "locked",
    "cand": {
-    "at": "12:04",
+    "at": "12:13",
     "kind": null,
     "fav": 1.2
    },
@@ -478,13 +478,10 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "11:58",
-    "kind": "hon",
-    "fav": 2.5,
-    "axis": 2,
-    "name": "ハクサンミレイ",
-    "pop": 3,
-    "odds": 6.0
+    "at": "12:13",
+    "kind": null,
+    "fav": 2.4,
+    "skip": "1番人気が2.4倍と強いため穴は見送り"
    }
   },
   {
@@ -531,10 +528,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "11:49",
+    "at": "12:13",
     "kind": null,
-    "fav": 1.0,
-    "skip": "1番人気が1.0倍と強いため穴は見送り"
+    "fav": 1.1
    }
   },
   {
@@ -642,7 +638,12 @@
    "surface": "ダ",
    "distance": 1800,
    "n": 7,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:13",
+    "kind": null,
+    "fav": 1.5
+   }
   },
   {
    "race_id": "202644122503",
@@ -653,7 +654,12 @@
    "surface": "ダ",
    "distance": 1200,
    "n": 8,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:13",
+    "kind": null,
+    "fav": 1.0
+   }
   },
   {
    "race_id": "202644122504",
@@ -1383,9 +1389,9 @@
    "n": 10,
    "status": "locked",
    "cand": {
-    "at": "12:04",
+    "at": "12:13",
     "kind": null,
-    "fav": 2.9
+    "fav": 2.7
    },
    "horses": [
     {
@@ -1672,9 +1678,9 @@
    "n": 9,
    "status": "wait",
    "cand": {
-    "at": "11:49",
+    "at": "12:13",
     "kind": null,
-    "fav": 1.8
+    "fav": 2.1
    }
   },
   {
@@ -1749,5 +1755,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-25T12:08+09:00"
+ "updated": "2026-12-25T12:13+09:00"
 }
