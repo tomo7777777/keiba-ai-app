@@ -13,9 +13,9 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "10:08",
+    "at": "10:31",
     "kind": null,
-    "fav": 3.5
+    "fav": 2.0
    }
   },
   {
@@ -63,7 +63,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:31",
+    "kind": null,
+    "fav": 5.8
+   }
   },
   {
    "race_id": "202642122505",
@@ -74,7 +79,12 @@
    "surface": "ダ",
    "distance": 1500,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:31",
+    "kind": null,
+    "fav": 4.4
+   }
   },
   {
    "race_id": "202642122506",
@@ -428,9 +438,13 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "10:08",
-    "kind": null,
-    "fav": 1.5
+    "at": "10:31",
+    "kind": "hon",
+    "fav": 2.0,
+    "axis": 9,
+    "name": "ドナエポナ",
+    "pop": 3,
+    "odds": 6.1
    }
   },
   {
@@ -458,7 +472,12 @@
    "surface": "ダ",
    "distance": 1500,
    "n": 8,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:31",
+    "kind": null,
+    "fav": 1.7
+   }
   },
   {
    "race_id": "202648122504",
@@ -560,5 +579,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-25T10:26+09:00"
+ "updated": "2026-12-25T10:30+09:00"
 }
