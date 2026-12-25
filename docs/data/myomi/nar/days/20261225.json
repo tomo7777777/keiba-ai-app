@@ -27,7 +27,12 @@
    "surface": "ダ",
    "distance": 1300,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:26",
+    "kind": null,
+    "fav": 1.1
+   }
   },
   {
    "race_id": "202642122503",
@@ -38,7 +43,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:26",
+    "kind": "ana",
+    "fav": 4.2,
+    "axis": 10,
+    "name": "フェスティヴニーサ",
+    "pop": 4,
+    "odds": 6.7
+   }
   },
   {
    "race_id": "202642122504",
@@ -285,7 +299,13 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 9,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:26",
+    "kind": null,
+    "fav": 1.1,
+    "skip": "1番人気が1.1倍と強いため穴は見送り"
+   }
   },
   {
    "race_id": "202646122503",
@@ -422,7 +442,12 @@
    "surface": "ダ",
    "distance": 1500,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:26",
+    "kind": null,
+    "fav": 1.8
+   }
   },
   {
    "race_id": "202648122503",
@@ -535,5 +560,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-25T10:13+09:00"
+ "updated": "2026-12-25T10:26+09:00"
 }
