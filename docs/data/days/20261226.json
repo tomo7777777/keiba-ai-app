@@ -2,7 +2,7 @@
  "demo": false,
  "date": "20261226",
  "fixed_at": "2026-12-26T14:12+09:00",
- "updated": "2026-12-26T17:14+09:00",
+ "updated": "2026-12-26T17:22+09:00",
  "races": [
   {
    "race_id": "202606050710",
@@ -207,7 +207,7 @@
      "mark": ""
     }
    ],
-   "odds_time": "17:14",
+   "odds_time": "17:22",
    "bets": {
     "honmei": {
      "label": "本命",
@@ -573,7 +573,7 @@
      "mark": ""
     }
    ],
-   "odds_time": "17:14",
+   "odds_time": "17:22",
    "bets": {},
    "confidence": 0.345
   },
@@ -894,7 +894,7 @@
      "mark": "△"
     }
    ],
-   "odds_time": "17:14",
+   "odds_time": "17:22",
    "bets": {},
    "confidence": 0.265
   },
@@ -1139,7 +1139,7 @@
      "mark": ""
     }
    ],
-   "odds_time": "17:14",
+   "odds_time": "17:22",
    "bets": {},
    "confidence": 0.22
   },
@@ -1422,7 +1422,7 @@
      "mark": ""
     }
    ],
-   "odds_time": "17:14",
+   "odds_time": "17:22",
    "bets": {},
    "confidence": 0.294
   },
@@ -1762,7 +1762,7 @@
      "mark": "◎"
     }
    ],
-   "odds_time": "17:14",
+   "odds_time": "17:22",
    "bets": {},
    "confidence": 0.095
   }
