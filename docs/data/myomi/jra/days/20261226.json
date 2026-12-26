@@ -5040,7 +5040,7 @@
    "n": 17,
    "status": "locked",
    "cand": {
-    "at": "15:04",
+    "at": "15:21",
     "kind": null,
     "fav": 2.6
    },
@@ -10598,8 +10598,13 @@
    "surface": "芝",
    "distance": 1800,
    "n": 17,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "15:21",
+    "kind": null,
+    "fav": 4.4
+   }
   }
  ],
- "updated": "2026-12-26T15:12+09:00"
+ "updated": "2026-12-26T15:21+09:00"
 }
