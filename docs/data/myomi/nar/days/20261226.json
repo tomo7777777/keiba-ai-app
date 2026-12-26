@@ -1813,13 +1813,13 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "12:08",
+    "at": "12:31",
     "kind": "hon",
-    "fav": 2.7,
+    "fav": 2.8,
     "axis": 7,
     "name": "パンセ",
     "pop": 3,
-    "odds": 9.8
+    "odds": 10.2
    }
   },
   {
@@ -2001,7 +2001,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:31",
+    "kind": "ana",
+    "fav": 3.5,
+    "axis": 8,
+    "name": "プレアオンリー",
+    "pop": 10,
+    "odds": 26.8
+   }
   },
   {
    "race_id": "202655122602",
@@ -2139,5 +2148,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-26T12:25+09:00"
+ "updated": "2026-12-26T12:30+09:00"
 }
