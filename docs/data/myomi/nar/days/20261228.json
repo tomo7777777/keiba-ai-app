@@ -1,0 +1,249 @@
+{
+ "circuit": "nar",
+ "date": "20261228",
+ "races": [
+  {
+   "race_id": "202644122801",
+   "place": "大井",
+   "r": 1,
+   "name": "C3一二",
+   "start": "15:25",
+   "surface": "ダ",
+   "distance": 1600,
+   "n": 14,
+   "status": "wait"
+  },
+  {
+   "race_id": "202644122802",
+   "place": "大井",
+   "r": 2,
+   "name": "C3一二",
+   "start": "16:00",
+   "surface": "ダ",
+   "distance": 1200,
+   "n": 12,
+   "status": "wait"
+  },
+  {
+   "race_id": "202644122803",
+   "place": "大井",
+   "r": 3,
+   "name": "2歳五六",
+   "start": "16:35",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 9,
+   "status": "wait"
+  },
+  {
+   "race_id": "202644122804",
+   "place": "大井",
+   "r": 4,
+   "name": "2歳五六",
+   "start": "17:10",
+   "surface": "ダ",
+   "distance": 1200,
+   "n": 13,
+   "status": "wait"
+  },
+  {
+   "race_id": "202644122805",
+   "place": "大井",
+   "r": 5,
+   "name": "カプリコーン賞競走(B2B3)",
+   "start": "17:45",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 11,
+   "status": "wait"
+  },
+  {
+   "race_id": "202644122806",
+   "place": "大井",
+   "r": 6,
+   "name": "コスモポリタン賞(C2)",
+   "start": "18:20",
+   "surface": "ダ",
+   "distance": 1600,
+   "n": 12,
+   "status": "wait"
+  },
+  {
+   "race_id": "202644122807",
+   "place": "大井",
+   "r": 7,
+   "name": "C21213",
+   "start": "18:55",
+   "surface": "ダ",
+   "distance": 1200,
+   "n": 14,
+   "status": "wait"
+  },
+  {
+   "race_id": "202644122808",
+   "place": "大井",
+   "r": 8,
+   "name": "オープス中郷賞競走(B1)",
+   "start": "19:30",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 15,
+   "status": "wait"
+  },
+  {
+   "race_id": "202644122809",
+   "place": "大井",
+   "r": 9,
+   "name": "’26セラフィナイト賞競走(2歳)OP",
+   "start": "20:10",
+   "surface": "ダ",
+   "distance": 1800,
+   "n": 10,
+   "status": "wait"
+  },
+  {
+   "race_id": "202644122810",
+   "place": "大井",
+   "r": 10,
+   "name": "2026ラストトゥインクル賞競走(A2)",
+   "start": "20:50",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 13,
+   "status": "wait"
+  },
+  {
+   "race_id": "202647122801",
+   "place": "笠松",
+   "r": 1,
+   "name": "年末開催は笠松ラボ!(C)",
+   "start": "10:30",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 8,
+   "status": "wait"
+  },
+  {
+   "race_id": "202647122802",
+   "place": "笠松",
+   "r": 2,
+   "name": "うぎちゃみパイセン生誕祭!!!(C)",
+   "start": "11:00",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 8,
+   "status": "wait"
+  },
+  {
+   "race_id": "202647122803",
+   "place": "笠松",
+   "r": 3,
+   "name": "善晴&葵晴お誕生日賞(C)",
+   "start": "11:30",
+   "surface": "ダ",
+   "distance": 1580,
+   "n": 8,
+   "status": "wait"
+  },
+  {
+   "race_id": "202647122804",
+   "place": "笠松",
+   "r": 4,
+   "name": "大門と夏穂さん結婚お祝い記念(C)",
+   "start": "12:00",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 9,
+   "status": "wait"
+  },
+  {
+   "race_id": "202647122805",
+   "place": "笠松",
+   "r": 5,
+   "name": "一発屋じゃ終われない!(C)",
+   "start": "12:30",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 7,
+   "status": "wait"
+  },
+  {
+   "race_id": "202647122806",
+   "place": "笠松",
+   "r": 6,
+   "name": "年の瀬特別(A)",
+   "start": "13:00",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 8,
+   "status": "wait"
+  },
+  {
+   "race_id": "202647122807",
+   "place": "笠松",
+   "r": 7,
+   "name": "HBA組合長賞(C)",
+   "start": "13:35",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 8,
+   "status": "wait"
+  },
+  {
+   "race_id": "202647122808",
+   "place": "笠松",
+   "r": 8,
+   "name": "みさ子生誕80周年記念(B)",
+   "start": "14:05",
+   "surface": "ダ",
+   "distance": 1580,
+   "n": 7,
+   "status": "wait"
+  },
+  {
+   "race_id": "202647122809",
+   "place": "笠松",
+   "r": 9,
+   "name": "もちつき特別(AB)",
+   "start": "14:35",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 9,
+   "status": "wait"
+  },
+  {
+   "race_id": "202647122810",
+   "place": "笠松",
+   "r": 10,
+   "name": "マックル賞(B)",
+   "start": "15:05",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 8,
+   "status": "wait"
+  },
+  {
+   "race_id": "202647122811",
+   "place": "笠松",
+   "r": 11,
+   "name": "忘年会特別(B)",
+   "start": "15:40",
+   "surface": "ダ",
+   "distance": 1800,
+   "n": 8,
+   "status": "wait"
+  },
+  {
+   "race_id": "202647122812",
+   "place": "笠松",
+   "r": 12,
+   "name": "仕事納め特別(B)",
+   "start": "16:15",
+   "surface": "ダ",
+   "distance": 1400,
+   "n": 10,
+   "status": "wait"
+  }
+ ],
+ "updated": "2026-12-28T06:02+09:00"
+}
