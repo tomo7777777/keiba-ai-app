@@ -4193,6 +4193,13 @@
     "at": "13:28",
     "kind": null,
     "fav": 4.2
+   },
+   "ev": {
+    "at": "13:34",
+    "tickets": [],
+    "sel": null,
+    "fav": 3.9,
+    "v": 2
    }
   },
   {
@@ -4204,7 +4211,12 @@
    "surface": "芝",
    "distance": 2500,
    "n": 13,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "13:34",
+    "kind": null,
+    "fav": 3.7
+   }
   },
   {
    "race_id": "202606050810",
@@ -7609,5 +7621,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-27T13:27+09:00"
+ "updated": "2026-12-27T13:34+09:00"
 }
