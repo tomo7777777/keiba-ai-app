@@ -2334,9 +2334,9 @@
    "n": 10,
    "status": "locked",
    "cand": {
-    "at": "12:57",
+    "at": "13:09",
     "kind": null,
-    "fav": 2.9
+    "fav": 1.9
    },
    "horses": [
     {
@@ -2575,10 +2575,13 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "12:44",
-    "kind": null,
-    "fav": 2.9,
-    "skip": "1番人気が2.9倍と強いため穴は見送り"
+    "at": "13:09",
+    "kind": "ana",
+    "fav": 3.4,
+    "axis": 1,
+    "name": "テルテ",
+    "pop": 11,
+    "odds": 28.1
    }
   },
   {
@@ -2612,13 +2615,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "12:44",
+    "at": "13:09",
     "kind": "ana",
-    "fav": 4.4,
+    "fav": 4.7,
     "axis": 11,
     "name": "ソレア",
     "pop": 6,
-    "odds": 10.0
+    "odds": 9.5
    }
   },
   {
@@ -2646,7 +2649,12 @@
    "surface": "ダ",
    "distance": 1600,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "13:09",
+    "kind": null,
+    "fav": 1.6
+   }
   },
   {
    "race_id": "202646122701",
@@ -2708,13 +2716,13 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "12:44",
+    "at": "13:09",
     "kind": "ana",
-    "fav": 3.7,
+    "fav": 3.5,
     "axis": 5,
     "name": "カロヤカ",
     "pop": 4,
-    "odds": 5.1
+    "odds": 5.8
    }
   },
   {
@@ -2744,9 +2752,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "12:45",
-    "kind": null,
-    "fav": 2.9
+    "at": "13:09",
+    "kind": "hon",
+    "fav": 3.8,
+    "axis": 2,
+    "name": "ミラコロヴァーグ",
+    "pop": 2,
+    "odds": 4.2
    }
   },
   {
@@ -2845,13 +2857,10 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "12:45",
-    "kind": "hon",
-    "fav": 2.5,
-    "axis": 1,
-    "name": "ナムラロビン",
-    "pop": 3,
-    "odds": 6.1
+    "at": "13:09",
+    "kind": null,
+    "fav": 1.8,
+    "skip": "1番人気が1.8倍と強いため穴は見送り"
    }
   },
   {
@@ -2943,5 +2952,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-27T13:02+09:00"
+ "updated": "2026-12-27T13:08+09:00"
 }
