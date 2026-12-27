@@ -1551,9 +1551,9 @@
    "n": 10,
    "status": "locked",
    "cand": {
-    "at": "11:57",
+    "at": "12:10",
     "kind": null,
-    "fav": 3.0
+    "fav": 2.6
    },
    "horses": [
     {
@@ -1796,7 +1796,7 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "11:46",
+    "at": "12:10",
     "kind": null,
     "fav": 2.6,
     "skip": "1番人気が2.6倍と強いため穴は見送り"
@@ -1845,13 +1845,13 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "11:47",
-    "kind": "ana",
-    "fav": 4.5,
-    "axis": 5,
-    "name": "セローム",
-    "pop": 8,
-    "odds": 13.0
+    "at": "12:10",
+    "kind": "hon",
+    "fav": 4.8,
+    "axis": 7,
+    "name": "エイシントゥラン",
+    "pop": 1,
+    "odds": 4.8
    }
   },
   {
@@ -2045,7 +2045,12 @@
    "surface": "ダ",
    "distance": 900,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:10",
+    "kind": null,
+    "fav": 2.4
+   }
   },
   {
    "race_id": "202655122702",
@@ -2158,5 +2163,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-27T12:03+09:00"
+ "updated": "2026-12-27T12:09+09:00"
 }
