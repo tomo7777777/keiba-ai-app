@@ -1439,9 +1439,9 @@
    "n": 10,
    "status": "locked",
    "cand": {
-    "at": "11:46",
+    "at": "11:57",
     "kind": null,
-    "fav": 3.7
+    "fav": 3.0
    },
    "horses": [
     {
@@ -1717,13 +1717,9 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "11:35",
-    "kind": "ana",
-    "fav": 5.2,
-    "axis": 7,
-    "name": "クラキンカ",
-    "pop": 7,
-    "odds": 11.1
+    "at": "11:58",
+    "kind": null,
+    "fav": 4.6
    }
   },
   {
@@ -1755,7 +1751,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "11:58",
+    "kind": "ana",
+    "fav": 3.7,
+    "axis": 11,
+    "name": "ソレア",
+    "pop": 8,
+    "odds": 16.6
+   }
   },
   {
    "race_id": "202636122711",
@@ -1839,9 +1844,13 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "11:35",
-    "kind": null,
-    "fav": 2.3
+    "at": "11:58",
+    "kind": "hon",
+    "fav": 3.9,
+    "axis": 5,
+    "name": "カロヤカ",
+    "pop": 3,
+    "odds": 4.1
    }
   },
   {
@@ -2037,5 +2046,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-27T11:52+09:00"
+ "updated": "2026-12-27T11:57+09:00"
 }
