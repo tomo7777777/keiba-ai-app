@@ -775,13 +775,9 @@
    "n": 12,
    "status": "locked",
    "cand": {
-    "at": "11:11",
-    "kind": "ana",
-    "fav": 3.8,
-    "axis": 3,
-    "name": "アステルグロリアス",
-    "pop": 6,
-    "odds": 13.0
+    "at": "11:23",
+    "kind": null,
+    "fav": 2.9
    },
    "horses": [
     {
@@ -1248,9 +1244,9 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "10:59",
+    "at": "11:23",
     "kind": null,
-    "fav": 2.5
+    "fav": 3.3
    }
   },
   {
@@ -1264,13 +1260,13 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "11:00",
+    "at": "11:23",
     "kind": "ana",
     "fav": 4.7,
     "axis": 6,
     "name": "グランジュール",
-    "pop": 5,
-    "odds": 6.6
+    "pop": 7,
+    "odds": 8.5
    }
   },
   {
@@ -1284,13 +1280,13 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "11:00",
+    "at": "11:23",
     "kind": "ana",
-    "fav": 3.2,
+    "fav": 3.5,
     "axis": 3,
     "name": "エイシンチョンパ",
-    "pop": 5,
-    "odds": 7.6
+    "pop": 6,
+    "odds": 8.7
    }
   },
   {
@@ -1338,7 +1334,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "11:23",
+    "kind": "ana",
+    "fav": 4.1,
+    "axis": 5,
+    "name": "セローム",
+    "pop": 7,
+    "odds": 11.8
+   }
   },
   {
    "race_id": "202636122710",
@@ -1631,5 +1636,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-27T11:11+09:00"
+ "updated": "2026-12-27T11:23+09:00"
 }
