@@ -275,13 +275,9 @@
     }
    },
    "cand": {
-    "at": "10:08",
-    "kind": "hon",
-    "fav": 1.9,
-    "axis": 12,
-    "name": "カットビホッキマン",
-    "pop": 2,
-    "odds": 4.3
+    "at": "10:19",
+    "kind": null,
+    "fav": 2.8
    }
   },
   {
@@ -373,7 +369,12 @@
    "surface": "ダ",
    "distance": 1600,
    "n": 8,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:19",
+    "kind": null,
+    "fav": 3.2
+   }
   },
   {
    "race_id": "202636122708",
@@ -455,7 +456,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 7,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:19",
+    "kind": null,
+    "fav": 3.6
+   }
   },
   {
    "race_id": "202646122703",
@@ -466,7 +472,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 9,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:19",
+    "kind": null,
+    "fav": 1.7
+   }
   },
   {
    "race_id": "202646122704",
@@ -667,5 +678,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-27T10:13+09:00"
+ "updated": "2026-12-27T10:19+09:00"
 }
