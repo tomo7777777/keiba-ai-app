@@ -2161,13 +2161,13 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "12:24",
-    "kind": "hon",
-    "fav": 2.7,
+    "at": "12:39",
+    "kind": "ana",
+    "fav": 3.0,
     "axis": 4,
     "name": "リュウノファイアー",
-    "pop": 3,
-    "odds": 7.5
+    "pop": 4,
+    "odds": 8.1
    }
   },
   {
@@ -2197,9 +2197,13 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "12:14",
-    "kind": null,
-    "fav": 2.5
+    "at": "12:39",
+    "kind": "ana",
+    "fav": 3.4,
+    "axis": 7,
+    "name": "フラメンタ",
+    "pop": 6,
+    "odds": 9.0
    }
   },
   {
@@ -2229,10 +2233,10 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "12:09",
+    "at": "12:39",
     "kind": null,
-    "fav": 2.2,
-    "skip": "1番人気が2.2倍と強いため穴は見送り"
+    "fav": 2.0,
+    "skip": "1番人気が2.0倍と強いため穴は見送り"
    }
   },
   {
@@ -5201,9 +5205,9 @@
    "n": 8,
    "status": "locked",
    "cand": {
-    "at": "12:29",
+    "at": "12:39",
     "kind": null,
-    "fav": 2.4
+    "fav": 2.1
    },
    "horses": [
     {
@@ -7370,7 +7374,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:39",
+    "kind": null,
+    "fav": 1.9
+   }
   },
   {
    "race_id": "202654122901",
@@ -7416,7 +7425,7 @@
    "n": 9,
    "status": "wait",
    "cand": {
-    "at": "12:09",
+    "at": "12:39",
     "kind": null,
     "fav": 1.0
    }
@@ -7430,7 +7439,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:39",
+    "kind": "ana",
+    "fav": 4.9,
+    "axis": 12,
+    "name": "カポデテュティカピ",
+    "pop": 5,
+    "odds": 9.2
+   }
   },
   {
    "race_id": "202654122905",
@@ -7521,5 +7539,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-29T12:34+09:00"
+ "updated": "2026-12-29T12:38+09:00"
 }
