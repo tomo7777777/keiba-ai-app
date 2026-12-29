@@ -3371,9 +3371,9 @@
    "n": 9,
    "status": "locked",
    "cand": {
-    "at": "14:23",
+    "at": "14:33",
     "kind": null,
-    "fav": 2.5
+    "fav": 3.4
    },
    "horses": [
     {
@@ -3600,7 +3600,7 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "14:09",
+    "at": "14:33",
     "kind": null,
     "fav": 1.6,
     "skip": "1番人気が1.6倍と強いため穴は見送り"
@@ -6652,9 +6652,9 @@
    "n": 12,
    "status": "locked",
    "cand": {
-    "at": "14:23",
+    "at": "14:33",
     "kind": null,
-    "fav": 1.8
+    "fav": 1.6
    },
    "horses": [
     {
@@ -9039,9 +9039,9 @@
    "n": 7,
    "status": "locked",
    "cand": {
-    "at": "14:23",
+    "at": "14:33",
     "kind": null,
-    "fav": 1.6
+    "fav": 1.2
    },
    "horses": [
     {
@@ -12023,7 +12023,7 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "14:23",
+    "at": "14:33",
     "kind": null,
     "fav": 2.3
    }
@@ -12071,9 +12071,9 @@
    "n": 6,
    "status": "locked",
    "cand": {
-    "at": "14:23",
+    "at": "14:33",
     "kind": null,
-    "fav": 2.7
+    "fav": 2.4
    },
    "horses": [
     {
@@ -12192,9 +12192,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "14:09",
+    "at": "14:33",
     "kind": null,
-    "fav": 2.6
+    "fav": 2.9
    }
   },
   {
@@ -12244,13 +12244,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "14:09",
+    "at": "14:33",
     "kind": "hon",
     "fav": 1.7,
     "axis": 11,
     "name": "ダートレイジング",
     "pop": 3,
-    "odds": 11.1
+    "odds": 10.9
    }
   },
   {
@@ -12342,5 +12342,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-29T14:27+09:00"
+ "updated": "2026-12-29T14:32+09:00"
 }
