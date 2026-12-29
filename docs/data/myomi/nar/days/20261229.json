@@ -238,9 +238,13 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "10:14",
-    "kind": null,
-    "fav": 5.2
+    "at": "10:23",
+    "kind": "ana",
+    "fav": 3.5,
+    "axis": 10,
+    "name": "アイノプライム",
+    "pop": 7,
+    "odds": 12.0
    }
   },
   {
@@ -252,7 +256,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:23",
+    "kind": "hon",
+    "fav": 3.6,
+    "axis": 3,
+    "name": "ミスメリッサ",
+    "pop": 3,
+    "odds": 5.4
+   }
   },
   {
    "race_id": "202636122904",
@@ -364,10 +377,13 @@
    "n": 14,
    "status": "locked",
    "cand": {
-    "at": "10:14",
-    "kind": null,
-    "fav": 2.7,
-    "skip": "1番人気が2.7倍と強いため穴は見送り"
+    "at": "10:23",
+    "kind": "ana",
+    "fav": 3.3,
+    "axis": 10,
+    "name": "チュウオーレオ",
+    "pop": 7,
+    "odds": 15.9
    },
    "horses": [
     {
@@ -870,9 +886,9 @@
    "n": 8,
    "status": "locked",
    "cand": {
-    "at": "10:14",
+    "at": "10:23",
     "kind": null,
-    "fav": 1.7
+    "fav": 2.9
    },
    "horses": [
     {
@@ -1039,9 +1055,9 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "10:14",
+    "at": "10:23",
     "kind": null,
-    "fav": 1.8
+    "fav": 2.3
    }
   },
   {
@@ -1415,13 +1431,9 @@
     }
    },
    "cand": {
-    "at": "10:14",
-    "kind": "ana",
-    "fav": 4.0,
-    "axis": 9,
-    "name": "ピノプーカ",
-    "pop": 10,
-    "odds": 27.9
+    "at": "10:23",
+    "kind": null,
+    "fav": 3.3
    }
   },
   {
@@ -1702,5 +1714,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-29T10:18+09:00"
+ "updated": "2026-12-29T10:23+09:00"
 }
