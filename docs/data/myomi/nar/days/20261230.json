@@ -1587,9 +1587,13 @@
    "n": 12,
    "status": "locked",
    "cand": {
-    "at": "12:25",
-    "kind": null,
-    "fav": 1.5
+    "at": "12:35",
+    "kind": "hon",
+    "fav": 1.5,
+    "axis": 6,
+    "name": "タイシロンブレード",
+    "pop": 2,
+    "odds": 5.6
    },
    "horses": [
     {
@@ -3538,7 +3542,12 @@
    "surface": "ダ",
    "distance": 1600,
    "n": 13,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:35",
+    "kind": null,
+    "fav": 2.5
+   }
   },
   {
    "race_id": "202644123011",
@@ -7373,7 +7382,7 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "12:07",
+    "at": "12:35",
     "kind": null,
     "fav": 2.1
    }
@@ -7390,5 +7399,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-30T12:30+09:00"
+ "updated": "2026-12-30T12:34+09:00"
 }
