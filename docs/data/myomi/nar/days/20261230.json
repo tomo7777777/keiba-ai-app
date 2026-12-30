@@ -235,13 +235,13 @@
    "n": 12,
    "status": "locked",
    "cand": {
-    "at": "10:26",
+    "at": "10:35",
     "kind": "hon",
-    "fav": 3.2,
+    "fav": 3.6,
     "axis": 6,
     "name": "クラージュクリール",
     "pop": 1,
-    "odds": 3.2
+    "odds": 3.6
    },
    "horses": [
     {
@@ -562,7 +562,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:35",
+    "kind": "hon",
+    "fav": 1.9,
+    "axis": 4,
+    "name": "タイキクラージュ",
+    "pop": 3,
+    "odds": 7.7
+   }
   },
   {
    "race_id": "202636123006",
@@ -941,13 +950,13 @@
    "n": 14,
    "status": "wait",
    "cand": {
-    "at": "10:26",
+    "at": "10:35",
     "kind": "ana",
-    "fav": 3.6,
+    "fav": 3.8,
     "axis": 6,
     "name": "ルビースターク",
-    "pop": 10,
-    "odds": 27.7
+    "pop": 7,
+    "odds": 16.4
    }
   },
   {
@@ -976,7 +985,13 @@
    "surface": "ダ",
    "distance": 1200,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:35",
+    "kind": null,
+    "fav": 2.8,
+    "skip": "1番人気が2.8倍と強いため穴は見送り"
+   }
   },
   {
    "race_id": "202644123005",
@@ -987,7 +1002,12 @@
    "surface": "ダ",
    "distance": 1600,
    "n": 14,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:35",
+    "kind": null,
+    "fav": 2.5
+   }
   },
   {
    "race_id": "202644123006",
@@ -1608,9 +1628,13 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "10:26",
-    "kind": null,
-    "fav": 2.7
+    "at": "10:35",
+    "kind": "hon",
+    "fav": 2.8,
+    "axis": 2,
+    "name": "ロスカキック",
+    "pop": 3,
+    "odds": 4.0
    }
   },
   {
@@ -1662,7 +1686,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 9,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:35",
+    "kind": null,
+    "fav": 1.2
+   }
   },
   {
    "race_id": "202647123007",
@@ -2128,7 +2157,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 9,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:35",
+    "kind": null,
+    "fav": 1.6
+   }
   },
   {
    "race_id": "202650123007",
@@ -2197,5 +2231,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-30T10:30+09:00"
+ "updated": "2026-12-30T10:35+09:00"
 }
