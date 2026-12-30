@@ -193,9 +193,13 @@
     }
    },
    "cand": {
-    "at": "10:03",
-    "kind": null,
-    "fav": 4.0
+    "at": "10:12",
+    "kind": "hon",
+    "fav": 2.9,
+    "axis": 3,
+    "name": "プロパティクシオン",
+    "pop": 1,
+    "odds": 2.9
    }
   },
   {
@@ -328,7 +332,12 @@
    "surface": "ダ",
    "distance": 1600,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:12",
+    "kind": null,
+    "fav": 2.2
+   }
   },
   {
    "race_id": "202644123002",
@@ -744,7 +753,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:12",
+    "kind": "hon",
+    "fav": 3.0,
+    "axis": 8,
+    "name": "ブリッド",
+    "pop": 2,
+    "odds": 3.7
+   }
   },
   {
    "race_id": "202647123003",
@@ -1077,7 +1095,12 @@
    "surface": "ダ",
    "distance": 820,
    "n": 5,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:12",
+    "kind": null,
+    "fav": 1.6
+   }
   },
   {
    "race_id": "202650123003",
@@ -1190,5 +1213,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-30T10:07+09:00"
+ "updated": "2026-12-30T10:12+09:00"
 }
