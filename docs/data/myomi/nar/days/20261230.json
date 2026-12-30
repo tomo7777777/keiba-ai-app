@@ -582,7 +582,13 @@
    "surface": "ダ",
    "distance": 850,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:40",
+    "kind": null,
+    "fav": 2.4,
+    "skip": "1番人気が2.4倍と強いため穴は見送り"
+   }
   },
   {
    "race_id": "202636123007",
@@ -661,9 +667,9 @@
    "n": 12,
    "status": "locked",
    "cand": {
-    "at": "10:31",
+    "at": "10:40",
     "kind": null,
-    "fav": 2.0
+    "fav": 2.1
    },
    "horses": [
     {
@@ -970,10 +976,10 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "10:17",
+    "at": "10:40",
     "kind": null,
-    "fav": 2.7,
-    "skip": "1番人気が2.7倍と強いため穴は見送り"
+    "fav": 2.3,
+    "skip": "1番人気が2.3倍と強いため穴は見送り"
    }
   },
   {
@@ -1018,7 +1024,16 @@
    "surface": "ダ",
    "distance": 1200,
    "n": 14,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:40",
+    "kind": "ana",
+    "fav": 3.2,
+    "axis": 14,
+    "name": "カガヤキスバル",
+    "pop": 6,
+    "odds": 13.0
+   }
   },
   {
    "race_id": "202644123007",
@@ -1410,13 +1425,9 @@
    "n": 9,
    "status": "locked",
    "cand": {
-    "at": "10:30",
-    "kind": "hon",
-    "fav": 1.1,
-    "axis": 1,
-    "name": "レイナクリューソス",
-    "pop": 1,
-    "odds": 1.1
+    "at": "10:40",
+    "kind": null,
+    "fav": 1.4
    },
    "horses": [
     {
@@ -1702,7 +1713,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 9,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:40",
+    "kind": null,
+    "fav": 1.8
+   }
   },
   {
    "race_id": "202647123008",
@@ -2003,7 +2019,7 @@
    "n": 5,
    "status": "locked",
    "cand": {
-    "at": "10:31",
+    "at": "10:40",
     "kind": null,
     "fav": 1.8
    },
@@ -2173,7 +2189,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:40",
+    "kind": null,
+    "fav": 1.8
+   }
   },
   {
    "race_id": "202650123008",
@@ -2231,5 +2252,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-30T10:35+09:00"
+ "updated": "2026-12-30T10:39+09:00"
 }
