@@ -1858,9 +1858,9 @@
    "n": 10,
    "status": "locked",
    "cand": {
-    "at": "12:45",
+    "at": "12:55",
     "kind": null,
-    "fav": 2.4
+    "fav": 2.5
    },
    "horses": [
     {
@@ -2103,13 +2103,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "12:31",
+    "at": "12:55",
     "kind": "ana",
-    "fav": 4.5,
+    "fav": 4.4,
     "axis": 1,
     "name": "ベラジオホープ",
-    "pop": 9,
-    "odds": 16.9
+    "pop": 7,
+    "odds": 12.3
    }
   },
   {
@@ -2153,7 +2153,12 @@
    "surface": "ダ",
    "distance": 1600,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:55",
+    "kind": null,
+    "fav": 3.3
+   }
   },
   {
    "race_id": "202636123112",
@@ -3537,9 +3542,9 @@
    "n": 9,
    "status": "locked",
    "cand": {
-    "at": "12:45",
+    "at": "12:55",
     "kind": null,
-    "fav": 2.2
+    "fav": 2.4
    },
    "horses": [
     {
@@ -3749,13 +3754,13 @@
    "n": 16,
    "status": "wait",
    "cand": {
-    "at": "12:31",
+    "at": "12:55",
     "kind": "ana",
-    "fav": 4.6,
+    "fav": 3.6,
     "axis": 8,
     "name": "エレレラナキラ",
     "pop": 9,
-    "odds": 25.3
+    "odds": 30.1
    }
   },
   {
@@ -5635,9 +5640,9 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "12:45",
+    "at": "12:55",
     "kind": null,
-    "fav": 1.5
+    "fav": 1.4
    }
   },
   {
@@ -7816,7 +7821,7 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "12:45",
+    "at": "12:55",
     "kind": null,
     "fav": 1.4
    }
@@ -7848,7 +7853,7 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "12:31",
+    "at": "12:55",
     "kind": null,
     "fav": 1.2
    }
@@ -7970,5 +7975,5 @@
    "status": "wait"
   }
  ],
- "updated": "2026-12-31T12:50+09:00"
+ "updated": "2026-12-31T12:54+09:00"
 }
