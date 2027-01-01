@@ -62,7 +62,13 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:10",
+    "kind": null,
+    "fav": 2.9,
+    "skip": "1番人気が2.9倍と強いため穴は見送り"
+   }
   },
   {
    "race_id": "202745010105",
@@ -73,7 +79,16 @@
    "surface": "ダ",
    "distance": 900,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:10",
+    "kind": "hon",
+    "fav": 2.9,
+    "axis": 5,
+    "name": "ベストツッキー",
+    "pop": 1,
+    "odds": 2.9
+   }
   },
   {
    "race_id": "202745010106",
@@ -427,5 +442,5 @@
    "status": "wait"
   }
  ],
- "updated": "2027-01-01T10:05+09:00"
+ "updated": "2027-01-01T10:10+09:00"
 }
