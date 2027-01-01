@@ -13,9 +13,9 @@
    "n": 12,
    "status": "locked",
    "cand": {
-    "at": "10:24",
+    "at": "10:33",
     "kind": null,
-    "fav": 2.5
+    "fav": 2.6
    },
    "horses": [
     {
@@ -342,10 +342,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "10:10",
+    "at": "10:33",
     "kind": null,
-    "fav": 2.9,
-    "skip": "1番人気が2.9倍と強いため穴は見送り"
+    "fav": 3.6
    }
   },
   {
@@ -359,13 +358,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "10:10",
-    "kind": "hon",
-    "fav": 2.9,
-    "axis": 5,
-    "name": "ベストツッキー",
-    "pop": 1,
-    "odds": 2.9
+    "at": "10:33",
+    "kind": null,
+    "fav": 1.5
    }
   },
   {
@@ -521,7 +516,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:33",
+    "kind": null,
+    "fav": 2.5
+   }
   },
   {
    "race_id": "202748010105",
@@ -668,7 +668,12 @@
    "surface": "ダ",
    "distance": 1300,
    "n": 8,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:33",
+    "kind": null,
+    "fav": 3.2
+   }
   },
   {
    "race_id": "202754010105",
@@ -759,5 +764,5 @@
    "status": "wait"
   }
  ],
- "updated": "2027-01-01T10:28+09:00"
+ "updated": "2027-01-01T10:33+09:00"
 }
