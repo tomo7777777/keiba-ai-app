@@ -324,9 +324,13 @@
    "n": 12,
    "status": "locked",
    "cand": {
-    "at": "10:46",
-    "kind": null,
-    "fav": 2.7
+    "at": "10:55",
+    "kind": "ana",
+    "fav": 3.2,
+    "axis": 5,
+    "name": "マッドチェイサー",
+    "pop": 6,
+    "odds": 10.6
    },
    "horses": [
     {
@@ -629,9 +633,13 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "10:33",
-    "kind": null,
-    "fav": 3.6
+    "at": "10:55",
+    "kind": "ana",
+    "fav": 3.3,
+    "axis": 12,
+    "name": "フィラメント",
+    "pop": 10,
+    "odds": 35.3
    }
   },
   {
@@ -645,9 +653,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "10:33",
+    "at": "10:55",
     "kind": null,
-    "fav": 1.5
+    "fav": 1.6
    }
   },
   {
@@ -811,9 +819,9 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "10:33",
+    "at": "10:55",
     "kind": null,
-    "fav": 2.5
+    "fav": 2.2
    }
   },
   {
@@ -968,7 +976,7 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "10:33",
+    "at": "10:55",
     "kind": null,
     "fav": 3.2
    }
@@ -1062,5 +1070,5 @@
    "status": "wait"
   }
  ],
- "updated": "2027-01-01T10:50+09:00"
+ "updated": "2027-01-01T10:55+09:00"
 }
