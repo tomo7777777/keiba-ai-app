@@ -1147,13 +1147,9 @@
    "n": 12,
    "status": "locked",
    "cand": {
-    "at": "11:53",
-    "kind": "ana",
-    "fav": 3.2,
-    "axis": 11,
-    "name": "モジモジ",
-    "pop": 6,
-    "odds": 17.1
+    "at": "12:02",
+    "kind": null,
+    "fav": 3.2
    },
    "horses": [
     {
@@ -1440,7 +1436,7 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "11:40",
+    "at": "12:02",
     "kind": null,
     "fav": 1.4
    }
@@ -1488,9 +1484,9 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "11:40",
+    "at": "12:02",
     "kind": null,
-    "fav": 1.9
+    "fav": 2.1
    }
   },
   {
@@ -1518,7 +1514,13 @@
    "surface": "ダ",
    "distance": 1500,
    "n": 13,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "12:02",
+    "kind": null,
+    "fav": 2.4,
+    "skip": "1番人気が2.4倍と強いため穴は見送り"
+   }
   },
   {
    "race_id": "202745010111",
@@ -1849,9 +1851,9 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "11:40",
+    "at": "12:02",
     "kind": null,
-    "fav": 2.5
+    "fav": 2.9
    }
   },
   {
@@ -1881,9 +1883,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "11:40",
+    "at": "12:02",
     "kind": null,
-    "fav": 2.5
+    "fav": 2.8
    }
   },
   {
@@ -2020,9 +2022,9 @@
    "n": 8,
    "status": "wait",
    "cand": {
-    "at": "11:40",
+    "at": "12:02",
     "kind": null,
-    "fav": 1.6
+    "fav": 1.9
    }
   },
   {
@@ -2125,5 +2127,5 @@
    "status": "wait"
   }
  ],
- "updated": "2027-01-01T11:57+09:00"
+ "updated": "2027-01-01T12:02+09:00"
 }
