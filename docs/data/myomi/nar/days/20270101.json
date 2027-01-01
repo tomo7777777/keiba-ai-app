@@ -13,13 +13,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "10:06",
-    "kind": "ana",
-    "fav": 3.1,
-    "axis": 6,
-    "name": "デザフィオヘーザ",
-    "pop": 4,
-    "odds": 9.1
+    "at": "10:15",
+    "kind": null,
+    "fav": 2.9
    }
   },
   {
@@ -99,7 +95,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:15",
+    "kind": "hon",
+    "fav": 3.5,
+    "axis": 2,
+    "name": "カンノンハヤテ",
+    "pop": 1,
+    "odds": 3.5
+   }
   },
   {
    "race_id": "202745010107",
@@ -442,5 +447,5 @@
    "status": "wait"
   }
  ],
- "updated": "2027-01-01T10:10+09:00"
+ "updated": "2027-01-01T10:14+09:00"
 }
