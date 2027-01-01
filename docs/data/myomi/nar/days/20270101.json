@@ -11,7 +11,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:06",
+    "kind": "ana",
+    "fav": 3.1,
+    "axis": 6,
+    "name": "デザフィオヘーザ",
+    "pop": 4,
+    "odds": 9.1
+   }
   },
   {
    "race_id": "202745010102",
@@ -33,7 +42,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:06",
+    "kind": "hon",
+    "fav": 1.0,
+    "axis": 7,
+    "name": "グァンバーレ",
+    "pop": 2,
+    "odds": 11.0
+   }
   },
   {
    "race_id": "202745010104",
@@ -143,7 +161,12 @@
    "surface": "ダ",
    "distance": 920,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:06",
+    "kind": null,
+    "fav": 3.2
+   }
   },
   {
    "race_id": "202748010102",
@@ -275,7 +298,12 @@
    "surface": "ダ",
    "distance": 1300,
    "n": 9,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:06",
+    "kind": null,
+    "fav": 1.5
+   }
   },
   {
    "race_id": "202754010102",
@@ -399,5 +427,5 @@
    "status": "wait"
   }
  ],
- "updated": "2027-01-01T06:00+09:00"
+ "updated": "2027-01-01T10:05+09:00"
 }
