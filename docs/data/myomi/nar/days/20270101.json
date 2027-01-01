@@ -3569,9 +3569,9 @@
    "n": 13,
    "status": "locked",
    "cand": {
-    "at": "15:27",
+    "at": "15:36",
     "kind": null,
-    "fav": 2.9
+    "fav": 2.4
    },
    "horses": [
     {
@@ -3893,9 +3893,9 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "15:18",
+    "at": "15:36",
     "kind": null,
-    "fav": 3.3
+    "fav": 3.5
    }
   },
   {
@@ -6528,13 +6528,9 @@
    "n": 11,
    "status": "locked",
    "cand": {
-    "at": "15:27",
-    "kind": "hon",
-    "fav": 2.9,
-    "axis": 9,
-    "name": "タケショウカイザー",
-    "pop": 3,
-    "odds": 6.8
+    "at": "15:36",
+    "kind": null,
+    "fav": 2.5
    },
    "horses": [
     {
@@ -6788,13 +6784,9 @@
    "n": 11,
    "status": "wait",
    "cand": {
-    "at": "15:27",
-    "kind": "ana",
-    "fav": 3.5,
-    "axis": 7,
-    "name": "ミスデルマー",
-    "pop": 4,
-    "odds": 5.2
+    "at": "15:36",
+    "kind": null,
+    "fav": 3.7
    }
   },
   {
@@ -6840,9 +6832,9 @@
    "n": 7,
    "status": "wait",
    "cand": {
-    "at": "15:14",
+    "at": "15:36",
     "kind": null,
-    "fav": 3.1
+    "fav": 3.0
    }
   },
   {
@@ -9321,9 +9313,9 @@
    "n": 9,
    "status": "wait",
    "cand": {
-    "at": "15:14",
+    "at": "15:36",
     "kind": null,
-    "fav": 2.7
+    "fav": 3.1
    }
   },
   {
@@ -9369,11 +9361,11 @@
    "n": 12,
    "status": "wait",
    "cand": {
-    "at": "15:14",
+    "at": "15:36",
     "kind": null,
-    "fav": 4.4
+    "fav": 4.6
    }
   }
  ],
- "updated": "2027-01-01T15:31+09:00"
+ "updated": "2027-01-01T15:36+09:00"
 }
