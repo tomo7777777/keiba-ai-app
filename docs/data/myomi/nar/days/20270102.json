@@ -13,10 +13,10 @@
    "n": 10,
    "status": "wait",
    "cand": {
-    "at": "10:07",
+    "at": "10:16",
     "kind": null,
-    "fav": 2.1,
-    "skip": "1番人気が2.1倍と強いため穴は見送り"
+    "fav": 2.5,
+    "skip": "1番人気が2.5倍と強いため穴は見送り"
    }
   },
   {
@@ -185,7 +185,12 @@
    "surface": "ダ",
    "distance": 1500,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:16",
+    "kind": null,
+    "fav": 1.0
+   }
   },
   {
    "race_id": "202748010203",
@@ -196,7 +201,12 @@
    "surface": "ダ",
    "distance": 920,
    "n": 11,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:16",
+    "kind": null,
+    "fav": 2.4
+   }
   },
   {
    "race_id": "202748010204",
@@ -581,10 +591,9 @@
     }
    },
    "cand": {
-    "at": "10:07",
+    "at": "10:16",
     "kind": null,
-    "fav": 1.4,
-    "skip": "1番人気が1.4倍と強いため穴は見送り"
+    "fav": 1.5
    }
   },
   {
@@ -650,7 +659,16 @@
    "surface": "ダ",
    "distance": 820,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:16",
+    "kind": "hon",
+    "fav": 1.0,
+    "axis": 7,
+    "name": "ロングセラーアスク",
+    "pop": 2,
+    "odds": 15.2
+   }
   },
   {
    "race_id": "202750010207",
@@ -719,5 +737,5 @@
    "status": "wait"
   }
  ],
- "updated": "2027-01-02T10:11+09:00"
+ "updated": "2027-01-02T10:16+09:00"
 }
