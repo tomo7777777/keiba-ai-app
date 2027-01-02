@@ -28,7 +28,13 @@
    "surface": "ダ",
    "distance": 900,
    "n": 10,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:11",
+    "kind": null,
+    "fav": 1.0,
+    "skip": "1番人気が1.0倍と強いため穴は見送り"
+   }
   },
   {
    "race_id": "202745010203",
@@ -39,7 +45,16 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 14,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:11",
+    "kind": "hon",
+    "fav": 2.6,
+    "axis": 2,
+    "name": "シェナチチカカ",
+    "pop": 3,
+    "odds": 11.2
+   }
   },
   {
    "race_id": "202745010204",
@@ -50,7 +65,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 14,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:11",
+    "kind": null,
+    "fav": 3.7
+   }
   },
   {
    "race_id": "202745010205",
@@ -603,7 +623,12 @@
    "surface": "ダ",
    "distance": 1400,
    "n": 12,
-   "status": "wait"
+   "status": "wait",
+   "cand": {
+    "at": "10:11",
+    "kind": null,
+    "fav": 2.5
+   }
   },
   {
    "race_id": "202750010205",
@@ -694,5 +719,5 @@
    "status": "wait"
   }
  ],
- "updated": "2027-01-02T10:06+09:00"
+ "updated": "2027-01-02T10:11+09:00"
 }
